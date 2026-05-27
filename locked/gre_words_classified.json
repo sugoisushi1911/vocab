@@ -1,0 +1,7970 @@
+[
+  {
+    "word": "abound",
+    "tier": 2
+  },
+  {
+    "word": "amorphous",
+    "tier": 2
+  },
+  {
+    "word": "austere",
+    "tier": 1
+  },
+  {
+    "word": "belie",
+    "tier": 1
+  },
+  {
+    "word": "capricious",
+    "tier": 1
+  },
+  {
+    "word": "cerebral",
+    "tier": 1
+  },
+  {
+    "word": "congenial",
+    "tier": 1
+  },
+  {
+    "word": "conspicuous",
+    "tier": 1
+  },
+  {
+    "word": "cursory",
+    "tier": 1
+  },
+  {
+    "word": "daunting",
+    "tier": 1
+  },
+  {
+    "word": "deify",
+    "tier": 1
+  },
+  {
+    "word": "didactic",
+    "tier": 1
+  },
+  {
+    "word": "disseminate",
+    "tier": 1
+  },
+  {
+    "word": "feasible",
+    "tier": 1
+  },
+  {
+    "word": "flout",
+    "tier": 1
+  },
+  {
+    "word": "homogeneous",
+    "tier": 1
+  },
+  {
+    "word": "humdrum",
+    "tier": 1
+  },
+  {
+    "word": "insipid",
+    "tier": 1
+  },
+  {
+    "word": "loquacious",
+    "tier": 1
+  },
+  {
+    "word": "misanthropic",
+    "tier": 1
+  },
+  {
+    "word": "misnomer",
+    "tier": 1
+  },
+  {
+    "word": "negligent",
+    "tier": 1
+  },
+  {
+    "word": "obsequious",
+    "tier": 1
+  },
+  {
+    "word": "placate",
+    "tier": 1
+  },
+  {
+    "word": "proclivity",
+    "tier": 1
+  },
+  {
+    "word": "puerile",
+    "tier": 1
+  },
+  {
+    "word": "quixotic",
+    "tier": 1
+  },
+  {
+    "word": "spendthrift",
+    "tier": 1
+  },
+  {
+    "word": "taciturn",
+    "tier": 1
+  },
+  {
+    "word": "wary",
+    "tier": 1
+  },
+  {
+    "word": "adulterate",
+    "tier": 1
+  },
+  {
+    "word": "advocate",
+    "tier": 1
+  },
+  {
+    "word": "aggrandize",
+    "tier": 1
+  },
+  {
+    "word": "alacrity",
+    "tier": 1
+  },
+  {
+    "word": "ambivalent",
+    "tier": 1
+  },
+  {
+    "word": "ameliorate",
+    "tier": 1
+  },
+  {
+    "word": "amenable",
+    "tier": 1
+  },
+  {
+    "word": "anachronistic",
+    "tier": 1
+  },
+  {
+    "word": "audacious",
+    "tier": 1
+  },
+  {
+    "word": "avaricious",
+    "tier": 1
+  },
+  {
+    "word": "banal",
+    "tier": 1
+  },
+  {
+    "word": "benign",
+    "tier": 1
+  },
+  {
+    "word": "brazen",
+    "tier": 1
+  },
+  {
+    "word": "calumny",
+    "tier": 1
+  },
+  {
+    "word": "candid",
+    "tier": 1
+  },
+  {
+    "word": "castigate",
+    "tier": 1
+  },
+  {
+    "word": "caustic",
+    "tier": 1
+  },
+  {
+    "word": "construe",
+    "tier": 1
+  },
+  {
+    "word": "contrite",
+    "tier": 1
+  },
+  {
+    "word": "convoluted",
+    "tier": 1
+  },
+  {
+    "word": "covet",
+    "tier": 2
+  },
+  {
+    "word": "craven",
+    "tier": 2
+  },
+  {
+    "word": "decorum",
+    "tier": 2
+  },
+  {
+    "word": "deft",
+    "tier": 2
+  },
+  {
+    "word": "demur",
+    "tier": 2
+  },
+  {
+    "word": "derivative",
+    "tier": 1
+  },
+  {
+    "word": "desiccate",
+    "tier": 3
+  },
+  {
+    "word": "diatribe",
+    "tier": 2
+  },
+  {
+    "word": "incredulous",
+    "tier": 2
+  },
+  {
+    "word": "ingenuous",
+    "tier": 1
+  },
+  {
+    "word": "abate",
+    "tier": 1
+  },
+  {
+    "word": "abjure",
+    "tier": 2
+  },
+  {
+    "word": "anomalous",
+    "tier": 1
+  },
+  {
+    "word": "antipathy",
+    "tier": 1
+  },
+  {
+    "word": "arcane",
+    "tier": 1
+  },
+  {
+    "word": "arduous",
+    "tier": 2
+  },
+  {
+    "word": "artless",
+    "tier": 1
+  },
+  {
+    "word": "ascetic",
+    "tier": 2
+  },
+  {
+    "word": "assuage",
+    "tier": 1
+  },
+  {
+    "word": "betray",
+    "tier": 3
+  },
+  {
+    "word": "bucolic",
+    "tier": 2
+  },
+  {
+    "word": "burgeon",
+    "tier": 1
+  },
+  {
+    "word": "cacophonous",
+    "tier": 3
+  },
+  {
+    "word": "canonize",
+    "tier": 3
+  },
+  {
+    "word": "censure",
+    "tier": 1
+  },
+  {
+    "word": "chicanery",
+    "tier": 2
+  },
+  {
+    "word": "coalesce",
+    "tier": 2
+  },
+  {
+    "word": "cogent",
+    "tier": 1
+  },
+  {
+    "word": "compelling",
+    "tier": 1
+  },
+  {
+    "word": "contend",
+    "tier": 2
+  },
+  {
+    "word": "copious",
+    "tier": 2
+  },
+  {
+    "word": "cosmopolitan",
+    "tier": 2
+  },
+  {
+    "word": "deference",
+    "tier": 2
+  },
+  {
+    "word": "desultory",
+    "tier": 1
+  },
+  {
+    "word": "diffident",
+    "tier": 2
+  },
+  {
+    "word": "dilatory",
+    "tier": 1
+  },
+  {
+    "word": "equivocate",
+    "tier": 1
+  },
+  {
+    "word": "polarize",
+    "tier": 2
+  },
+  {
+    "word": "prodigal",
+    "tier": 1
+  },
+  {
+    "word": "verbose",
+    "tier": 1
+  },
+  {
+    "word": "abstain",
+    "tier": 2
+  },
+  {
+    "word": "approbation",
+    "tier": 1
+  },
+  {
+    "word": "cherish",
+    "tier": 3
+  },
+  {
+    "word": "corroborate",
+    "tier": 1
+  },
+  {
+    "word": "disparate",
+    "tier": 1
+  },
+  {
+    "word": "emulate",
+    "tier": 2
+  },
+  {
+    "word": "enervate",
+    "tier": 2
+  },
+  {
+    "word": "ephemeral",
+    "tier": 1
+  },
+  {
+    "word": "fervid",
+    "tier": 1
+  },
+  {
+    "word": "garrulous",
+    "tier": 1
+  },
+  {
+    "word": "incendiary",
+    "tier": 2
+  },
+  {
+    "word": "inimical",
+    "tier": 2
+  },
+  {
+    "word": "intimate",
+    "tier": 2
+  },
+  {
+    "word": "invigorate",
+    "tier": 1
+  },
+  {
+    "word": "mitigate",
+    "tier": 1
+  },
+  {
+    "word": "obsolete",
+    "tier": 1
+  },
+  {
+    "word": "opaque",
+    "tier": 1
+  },
+  {
+    "word": "paradigmatic",
+    "tier": 2
+  },
+  {
+    "word": "pedantic",
+    "tier": 1
+  },
+  {
+    "word": "placid",
+    "tier": 1
+  },
+  {
+    "word": "polemical",
+    "tier": 1
+  },
+  {
+    "word": "precipitate",
+    "tier": 1
+  },
+  {
+    "word": "profundity",
+    "tier": 2
+  },
+  {
+    "word": "prophetic",
+    "tier": 2
+  },
+  {
+    "word": "prudent",
+    "tier": 1
+  },
+  {
+    "word": "punctilious",
+    "tier": 2
+  },
+  {
+    "word": "recondite",
+    "tier": 2
+  },
+  {
+    "word": "scrupulous",
+    "tier": 1
+  },
+  {
+    "word": "tranquil",
+    "tier": 3
+  },
+  {
+    "word": "vacillate",
+    "tier": 1
+  },
+  {
+    "word": "aloof",
+    "tier": 1
+  },
+  {
+    "word": "clangor",
+    "tier": 4
+  },
+  {
+    "word": "conventional",
+    "tier": 2
+  },
+  {
+    "word": "debunk",
+    "tier": 2
+  },
+  {
+    "word": "diminutive",
+    "tier": 3
+  },
+  {
+    "word": "discernible",
+    "tier": 3
+  },
+  {
+    "word": "enigmatic",
+    "tier": 1
+  },
+  {
+    "word": "estranged",
+    "tier": 3
+  },
+  {
+    "word": "extravagant",
+    "tier": 3
+  },
+  {
+    "word": "fanciful",
+    "tier": 3
+  },
+  {
+    "word": "frivolous",
+    "tier": 3
+  },
+  {
+    "word": "heterogeneous",
+    "tier": 1
+  },
+  {
+    "word": "imperious",
+    "tier": 2
+  },
+  {
+    "word": "impertinent",
+    "tier": 1
+  },
+  {
+    "word": "invasive",
+    "tier": 3
+  },
+  {
+    "word": "irresolute",
+    "tier": 2
+  },
+  {
+    "word": "laudable",
+    "tier": 2
+  },
+  {
+    "word": "lax",
+    "tier": 1
+  },
+  {
+    "word": "marginalize",
+    "tier": 2
+  },
+  {
+    "word": "panache",
+    "tier": 3
+  },
+  {
+    "word": "plodding",
+    "tier": 2
+  },
+  {
+    "word": "prosaic",
+    "tier": 1
+  },
+  {
+    "word": "remedial",
+    "tier": 3
+  },
+  {
+    "word": "restive",
+    "tier": 2
+  },
+  {
+    "word": "sporadic",
+    "tier": 1
+  },
+  {
+    "word": "stigmatize",
+    "tier": 2
+  },
+  {
+    "word": "undermine",
+    "tier": 1
+  },
+  {
+    "word": "utterly",
+    "tier": 3
+  },
+  {
+    "word": "weary",
+    "tier": 2
+  },
+  {
+    "word": "zealous",
+    "tier": 1
+  },
+  {
+    "word": "admonish",
+    "tier": 1
+  },
+  {
+    "word": "aesthetic",
+    "tier": 2
+  },
+  {
+    "word": "affectation",
+    "tier": 2
+  },
+  {
+    "word": "alleviate",
+    "tier": 1
+  },
+  {
+    "word": "analogous",
+    "tier": 1
+  },
+  {
+    "word": "bolster",
+    "tier": 1
+  },
+  {
+    "word": "chauvinistic",
+    "tier": 3
+  },
+  {
+    "word": "connoisseur",
+    "tier": 3
+  },
+  {
+    "word": "dissemble",
+    "tier": 1
+  },
+  {
+    "word": "dogged",
+    "tier": 1
+  },
+  {
+    "word": "dupe",
+    "tier": 2
+  },
+  {
+    "word": "empirical",
+    "tier": 1
+  },
+  {
+    "word": "engender",
+    "tier": 2
+  },
+  {
+    "word": "entitled",
+    "tier": 3
+  },
+  {
+    "word": "pertinacious",
+    "tier": 1
+  },
+  {
+    "word": "presumptuous",
+    "tier": 1
+  },
+  {
+    "word": "probity",
+    "tier": 1
+  },
+  {
+    "word": "proliferate",
+    "tier": 1
+  },
+  {
+    "word": "specious",
+    "tier": 1
+  },
+  {
+    "word": "spurious",
+    "tier": 1
+  },
+  {
+    "word": "subjective",
+    "tier": 1
+  },
+  {
+    "word": "subvert",
+    "tier": 1
+  },
+  {
+    "word": "timorous",
+    "tier": 2
+  },
+  {
+    "word": "tortuous",
+    "tier": 1
+  },
+  {
+    "word": "tractable",
+    "tier": 2
+  },
+  {
+    "word": "transient",
+    "tier": 1
+  },
+  {
+    "word": "ubiquitous",
+    "tier": 1
+  },
+  {
+    "word": "underscore",
+    "tier": 1
+  },
+  {
+    "word": "venal",
+    "tier": 2
+  },
+  {
+    "word": "venerate",
+    "tier": 2
+  },
+  {
+    "word": "appease",
+    "tier": 1
+  },
+  {
+    "word": "arbitrary",
+    "tier": 1
+  },
+  {
+    "word": "archaic",
+    "tier": 1
+  },
+  {
+    "word": "clamorous",
+    "tier": 2
+  },
+  {
+    "word": "dearth",
+    "tier": 1
+  },
+  {
+    "word": "explicable",
+    "tier": 3
+  },
+  {
+    "word": "hyperbole",
+    "tier": 2
+  },
+  {
+    "word": "immutable",
+    "tier": 1
+  },
+  {
+    "word": "indefatigable",
+    "tier": 2
+  },
+  {
+    "word": "indolent",
+    "tier": 1
+  },
+  {
+    "word": "insular",
+    "tier": 2
+  },
+  {
+    "word": "intransigent",
+    "tier": 1
+  },
+  {
+    "word": "intrepid",
+    "tier": 1
+  },
+  {
+    "word": "irreverent",
+    "tier": 2
+  },
+  {
+    "word": "loathe",
+    "tier": 2
+  },
+  {
+    "word": "malign",
+    "tier": 1
+  },
+  {
+    "word": "malleable",
+    "tier": 1
+  },
+  {
+    "word": "neophyte",
+    "tier": 2
+  },
+  {
+    "word": "plastic",
+    "tier": 3
+  },
+  {
+    "word": "platitude",
+    "tier": 1
+  },
+  {
+    "word": "prescient",
+    "tier": 1
+  },
+  {
+    "word": "pristine",
+    "tier": 2
+  },
+  {
+    "word": "reproach",
+    "tier": 2
+  },
+  {
+    "word": "robust",
+    "tier": 1
+  },
+  {
+    "word": "salubrious",
+    "tier": 2
+  },
+  {
+    "word": "sanction",
+    "tier": 2
+  },
+  {
+    "word": "sedulous",
+    "tier": 1
+  },
+  {
+    "word": "soporific",
+    "tier": 2
+  },
+  {
+    "word": "stern",
+    "tier": 3
+  },
+  {
+    "word": "tendentious",
+    "tier": 1
+  },
+  {
+    "word": "accentuate",
+    "tier": 2
+  },
+  {
+    "word": "conjectural",
+    "tier": 2
+  },
+  {
+    "word": "convivial",
+    "tier": 2
+  },
+  {
+    "word": "decadent",
+    "tier": 2
+  },
+  {
+    "word": "egregious",
+    "tier": 1
+  },
+  {
+    "word": "evanescent",
+    "tier": 1
+  },
+  {
+    "word": "flamboyant",
+    "tier": 2
+  },
+  {
+    "word": "forestall",
+    "tier": 1
+  },
+  {
+    "word": "gainsay",
+    "tier": 1
+  },
+  {
+    "word": "galvanize",
+    "tier": 1
+  },
+  {
+    "word": "indiscriminate",
+    "tier": 1
+  },
+  {
+    "word": "innocuous",
+    "tier": 1
+  },
+  {
+    "word": "momentary",
+    "tier": 2
+  },
+  {
+    "word": "mundane",
+    "tier": 1
+  },
+  {
+    "word": "nettlesome",
+    "tier": 2
+  },
+  {
+    "word": "nullify",
+    "tier": 1
+  },
+  {
+    "word": "obviate",
+    "tier": 1
+  },
+  {
+    "word": "omnipresent",
+    "tier": 1
+  },
+  {
+    "word": "oust",
+    "tier": 2
+  },
+  {
+    "word": "palpable",
+    "tier": 1
+  },
+  {
+    "word": "perfidy",
+    "tier": 2
+  },
+  {
+    "word": "profuse",
+    "tier": 2
+  },
+  {
+    "word": "pugnacious",
+    "tier": 1
+  },
+  {
+    "word": "sagacious",
+    "tier": 1
+  },
+  {
+    "word": "sanguine",
+    "tier": 2
+  },
+  {
+    "word": "scant",
+    "tier": 1
+  },
+  {
+    "word": "skullduggery",
+    "tier": 4
+  },
+  {
+    "word": "trivial",
+    "tier": 1
+  },
+  {
+    "word": "utilitarian",
+    "tier": 2
+  },
+  {
+    "word": "vapid",
+    "tier": 1
+  },
+  {
+    "word": "boorish",
+    "tier": 2
+  },
+  {
+    "word": "brook",
+    "tier": 2
+  },
+  {
+    "word": "circumspect",
+    "tier": 1
+  },
+  {
+    "word": "comity",
+    "tier": 3
+  },
+  {
+    "word": "commensurate",
+    "tier": 2
+  },
+  {
+    "word": "cordial",
+    "tier": 2
+  },
+  {
+    "word": "deleterious",
+    "tier": 1
+  },
+  {
+    "word": "dichotomy",
+    "tier": 2
+  },
+  {
+    "word": "edify",
+    "tier": 2
+  },
+  {
+    "word": "elicit",
+    "tier": 1
+  },
+  {
+    "word": "erudite",
+    "tier": 1
+  },
+  {
+    "word": "fecund",
+    "tier": 2
+  },
+  {
+    "word": "feeble",
+    "tier": 3
+  },
+  {
+    "word": "felicitous",
+    "tier": 2
+  },
+  {
+    "word": "forbear",
+    "tier": 2
+  },
+  {
+    "word": "haphazard",
+    "tier": 1
+  },
+  {
+    "word": "hodgepodge",
+    "tier": 3
+  },
+  {
+    "word": "impede",
+    "tier": 1
+  },
+  {
+    "word": "impetuous",
+    "tier": 1
+  },
+  {
+    "word": "irascible",
+    "tier": 2
+  },
+  {
+    "word": "mercenary",
+    "tier": 2
+  },
+  {
+    "word": "meticulous",
+    "tier": 1
+  },
+  {
+    "word": "mordant",
+    "tier": 1
+  },
+  {
+    "word": "outstrip",
+    "tier": 2
+  },
+  {
+    "word": "precarious",
+    "tier": 1
+  },
+  {
+    "word": "quirky",
+    "tier": 3
+  },
+  {
+    "word": "repudiate",
+    "tier": 1
+  },
+  {
+    "word": "tact",
+    "tier": 3
+  },
+  {
+    "word": "trifling",
+    "tier": 2
+  },
+  {
+    "word": "turbulent",
+    "tier": 2
+  },
+  {
+    "word": "acumen",
+    "tier": 2
+  },
+  {
+    "word": "antithesis",
+    "tier": 2
+  },
+  {
+    "word": "ascribe",
+    "tier": 2
+  },
+  {
+    "word": "befuddled",
+    "tier": 2
+  },
+  {
+    "word": "eschew",
+    "tier": 1
+  },
+  {
+    "word": "esoteric",
+    "tier": 1
+  },
+  {
+    "word": "evasive",
+    "tier": 2
+  },
+  {
+    "word": "exculpate",
+    "tier": 1
+  },
+  {
+    "word": "expedite",
+    "tier": 1
+  },
+  {
+    "word": "fastidious",
+    "tier": 1
+  },
+  {
+    "word": "feign",
+    "tier": 1
+  },
+  {
+    "word": "furtive",
+    "tier": 2
+  },
+  {
+    "word": "hamper",
+    "tier": 1
+  },
+  {
+    "word": "indispensable",
+    "tier": 2
+  },
+  {
+    "word": "lament",
+    "tier": 2
+  },
+  {
+    "word": "myopic",
+    "tier": 2
+  },
+  {
+    "word": "nonchalant",
+    "tier": 1
+  },
+  {
+    "word": "partial",
+    "tier": 2
+  },
+  {
+    "word": "pensive",
+    "tier": 2
+  },
+  {
+    "word": "portend",
+    "tier": 1
+  },
+  {
+    "word": "provincial",
+    "tier": 1
+  },
+  {
+    "word": "rudimentary",
+    "tier": 2
+  },
+  {
+    "word": "salutary",
+    "tier": 1
+  },
+  {
+    "word": "sever",
+    "tier": 2
+  },
+  {
+    "word": "slight",
+    "tier": 2
+  },
+  {
+    "word": "somnolent",
+    "tier": 3
+  },
+  {
+    "word": "stoic",
+    "tier": 1
+  },
+  {
+    "word": "supersede",
+    "tier": 1
+  },
+  {
+    "word": "tout",
+    "tier": 2
+  },
+  {
+    "word": "wane",
+    "tier": 1
+  },
+  {
+    "word": "abhor",
+    "tier": 2
+  },
+  {
+    "word": "boisterous",
+    "tier": 2
+  },
+  {
+    "word": "chivalrous",
+    "tier": 3
+  },
+  {
+    "word": "churlish",
+    "tier": 2
+  },
+  {
+    "word": "clandestine",
+    "tier": 2
+  },
+  {
+    "word": "complacent",
+    "tier": 1
+  },
+  {
+    "word": "cumbersome",
+    "tier": 2
+  },
+  {
+    "word": "debilitating",
+    "tier": 2
+  },
+  {
+    "word": "deliberate",
+    "tier": 2
+  },
+  {
+    "word": "droll",
+    "tier": 3
+  },
+  {
+    "word": "eccentric",
+    "tier": 2
+  },
+  {
+    "word": "fractious",
+    "tier": 2
+  },
+  {
+    "word": "limpid",
+    "tier": 2
+  },
+  {
+    "word": "mawkish",
+    "tier": 3
+  },
+  {
+    "word": "obeisance",
+    "tier": 3
+  },
+  {
+    "word": "ostentatious",
+    "tier": 1
+  },
+  {
+    "word": "panacea",
+    "tier": 2
+  },
+  {
+    "word": "perfunctory",
+    "tier": 1
+  },
+  {
+    "word": "perilous",
+    "tier": 2
+  },
+  {
+    "word": "pervasive",
+    "tier": 1
+  },
+  {
+    "word": "preclude",
+    "tier": 1
+  },
+  {
+    "word": "predilection",
+    "tier": 2
+  },
+  {
+    "word": "rapacious",
+    "tier": 2
+  },
+  {
+    "word": "relish",
+    "tier": 2
+  },
+  {
+    "word": "satirical",
+    "tier": 2
+  },
+  {
+    "word": "sham",
+    "tier": 1
+  },
+  {
+    "word": "skirt",
+    "tier": 3
+  },
+  {
+    "word": "sluggish",
+    "tier": 1
+  },
+  {
+    "word": "spartan",
+    "tier": 1
+  },
+  {
+    "word": "truculent",
+    "tier": 1
+  },
+  {
+    "word": "acrimonious",
+    "tier": 1
+  },
+  {
+    "word": "belligerent",
+    "tier": 1
+  },
+  {
+    "word": "beneficent",
+    "tier": 2
+  },
+  {
+    "word": "canny",
+    "tier": 2
+  },
+  {
+    "word": "cavalier",
+    "tier": 2
+  },
+  {
+    "word": "distressed",
+    "tier": 3
+  },
+  {
+    "word": "dwindle",
+    "tier": 1
+  },
+  {
+    "word": "eclipse",
+    "tier": 2
+  },
+  {
+    "word": "encyclopedic",
+    "tier": 3
+  },
+  {
+    "word": "exacerbate",
+    "tier": 1
+  },
+  {
+    "word": "exasperated",
+    "tier": 2
+  },
+  {
+    "word": "fungible",
+    "tier": 3
+  },
+  {
+    "word": "hackneyed",
+    "tier": 1
+  },
+  {
+    "word": "incongruous",
+    "tier": 1
+  },
+  {
+    "word": "interchangeable",
+    "tier": 3
+  },
+  {
+    "word": "laconic",
+    "tier": 1
+  },
+  {
+    "word": "lucrative",
+    "tier": 2
+  },
+  {
+    "word": "magisterial",
+    "tier": 3
+  },
+  {
+    "word": "onerous",
+    "tier": 1
+  },
+  {
+    "word": "opprobrium",
+    "tier": 2
+  },
+  {
+    "word": "parsimonious",
+    "tier": 1
+  },
+  {
+    "word": "peripheral",
+    "tier": 1
+  },
+  {
+    "word": "provocative",
+    "tier": 2
+  },
+  {
+    "word": "renounce",
+    "tier": 2
+  },
+  {
+    "word": "tempestuous",
+    "tier": 2
+  },
+  {
+    "word": "tenable",
+    "tier": 1
+  },
+  {
+    "word": "transgression",
+    "tier": 2
+  },
+  {
+    "word": "urbane",
+    "tier": 2
+  },
+  {
+    "word": "verisimilitude",
+    "tier": 3
+  },
+  {
+    "word": "vitiate",
+    "tier": 1
+  },
+  {
+    "word": "affinity",
+    "tier": 2
+  },
+  {
+    "word": "altruistic",
+    "tier": 1
+  },
+  {
+    "word": "baroque",
+    "tier": 3
+  },
+  {
+    "word": "byzantine",
+    "tier": 3
+  },
+  {
+    "word": "compromise",
+    "tier": 2
+  },
+  {
+    "word": "conciliatory",
+    "tier": 1
+  },
+  {
+    "word": "countenance",
+    "tier": 2
+  },
+  {
+    "word": "covert",
+    "tier": 1
+  },
+  {
+    "word": "credible",
+    "tier": 1
+  },
+  {
+    "word": "diffuse",
+    "tier": 1
+  },
+  {
+    "word": "documentary",
+    "tier": 3
+  },
+  {
+    "word": "exhaustive",
+    "tier": 1
+  },
+  {
+    "word": "exhilarating",
+    "tier": 2
+  },
+  {
+    "word": "extraneous",
+    "tier": 1
+  },
+  {
+    "word": "fervor",
+    "tier": 2
+  },
+  {
+    "word": "futile",
+    "tier": 1
+  },
+  {
+    "word": "illusory",
+    "tier": 2
+  },
+  {
+    "word": "invidious",
+    "tier": 2
+  },
+  {
+    "word": "lethargic",
+    "tier": 1
+  },
+  {
+    "word": "metaphorical",
+    "tier": 2
+  },
+  {
+    "word": "mimic",
+    "tier": 2
+  },
+  {
+    "word": "numinous",
+    "tier": 3
+  },
+  {
+    "word": "obscure",
+    "tier": 1
+  },
+  {
+    "word": "overt",
+    "tier": 1
+  },
+  {
+    "word": "pellucid",
+    "tier": 1
+  },
+  {
+    "word": "perpetuate",
+    "tier": 2
+  },
+  {
+    "word": "rational",
+    "tier": 2
+  },
+  {
+    "word": "scathing",
+    "tier": 1
+  },
+  {
+    "word": "subtle",
+    "tier": 1
+  },
+  {
+    "word": "superficial",
+    "tier": 1
+  },
+  {
+    "word": "acquiesce",
+    "tier": 2
+  },
+  {
+    "word": "adroit",
+    "tier": 2
+  },
+  {
+    "word": "amend",
+    "tier": 2
+  },
+  {
+    "word": "animus",
+    "tier": 2
+  },
+  {
+    "word": "apologist",
+    "tier": 2
+  },
+  {
+    "word": "astringent",
+    "tier": 3
+  },
+  {
+    "word": "collaborate",
+    "tier": 2
+  },
+  {
+    "word": "competent",
+    "tier": 3
+  },
+  {
+    "word": "correlate",
+    "tier": 1
+  },
+  {
+    "word": "deride",
+    "tier": 1
+  },
+  {
+    "word": "dictate",
+    "tier": 2
+  },
+  {
+    "word": "discreet",
+    "tier": 1
+  },
+  {
+    "word": "divorced",
+    "tier": 3
+  },
+  {
+    "word": "elitist",
+    "tier": 3
+  },
+  {
+    "word": "exacting",
+    "tier": 1
+  },
+  {
+    "word": "flummoxed",
+    "tier": 3
+  },
+  {
+    "word": "fruitful",
+    "tier": 2
+  },
+  {
+    "word": "inborn",
+    "tier": 3
+  },
+  {
+    "word": "polymath",
+    "tier": 3
+  },
+  {
+    "word": "reticent",
+    "tier": 1
+  },
+  {
+    "word": "stringent",
+    "tier": 1
+  },
+  {
+    "word": "subservient",
+    "tier": 2
+  },
+  {
+    "word": "surreptitious",
+    "tier": 1
+  },
+  {
+    "word": "tantalizing",
+    "tier": 2
+  },
+  {
+    "word": "tantamount",
+    "tier": 2
+  },
+  {
+    "word": "torpor",
+    "tier": 2
+  },
+  {
+    "word": "trenchant",
+    "tier": 1
+  },
+  {
+    "word": "umbrage",
+    "tier": 2
+  },
+  {
+    "word": "versatile",
+    "tier": 1
+  },
+  {
+    "word": "wayward",
+    "tier": 3
+  },
+  {
+    "word": "alienate",
+    "tier": 2
+  },
+  {
+    "word": "apathy",
+    "tier": 1
+  },
+  {
+    "word": "apropos",
+    "tier": 2
+  },
+  {
+    "word": "apt",
+    "tier": 1
+  },
+  {
+    "word": "cloak",
+    "tier": 2
+  },
+  {
+    "word": "consensus",
+    "tier": 2
+  },
+  {
+    "word": "distort",
+    "tier": 1
+  },
+  {
+    "word": "divergent",
+    "tier": 1
+  },
+  {
+    "word": "elated",
+    "tier": 2
+  },
+  {
+    "word": "enchant",
+    "tier": 3
+  },
+  {
+    "word": "entrench",
+    "tier": 2
+  },
+  {
+    "word": "exotic",
+    "tier": 3
+  },
+  {
+    "word": "exploitative",
+    "tier": 3
+  },
+  {
+    "word": "foreseeable",
+    "tier": 3
+  },
+  {
+    "word": "forsake",
+    "tier": 2
+  },
+  {
+    "word": "gratify",
+    "tier": 3
+  },
+  {
+    "word": "heed",
+    "tier": 2
+  },
+  {
+    "word": "judicious",
+    "tier": 1
+  },
+  {
+    "word": "lucid",
+    "tier": 1
+  },
+  {
+    "word": "pertinent",
+    "tier": 1
+  },
+  {
+    "word": "propriety",
+    "tier": 2
+  },
+  {
+    "word": "scintillating",
+    "tier": 2
+  },
+  {
+    "word": "sensational",
+    "tier": 3
+  },
+  {
+    "word": "sophisticated",
+    "tier": 2
+  },
+  {
+    "word": "strife",
+    "tier": 2
+  },
+  {
+    "word": "understated",
+    "tier": 2
+  },
+  {
+    "word": "unscrupulous",
+    "tier": 2
+  },
+  {
+    "word": "veracity",
+    "tier": 1
+  },
+  {
+    "word": "virulent",
+    "tier": 1
+  },
+  {
+    "word": "volatile",
+    "tier": 1
+  },
+  {
+    "word": "antedate",
+    "tier": 3
+  },
+  {
+    "word": "banish",
+    "tier": 2
+  },
+  {
+    "word": "bridle",
+    "tier": 2
+  },
+  {
+    "word": "comply",
+    "tier": 2
+  },
+  {
+    "word": "crestfallen",
+    "tier": 2
+  },
+  {
+    "word": "curtail",
+    "tier": 1
+  },
+  {
+    "word": "elucidate",
+    "tier": 1
+  },
+  {
+    "word": "evade",
+    "tier": 2
+  },
+  {
+    "word": "feckless",
+    "tier": 2
+  },
+  {
+    "word": "fester",
+    "tier": 3
+  },
+  {
+    "word": "iconoclastic",
+    "tier": 1
+  },
+  {
+    "word": "immure",
+    "tier": 4
+  },
+  {
+    "word": "improvise",
+    "tier": 3
+  },
+  {
+    "word": "inhibit",
+    "tier": 1
+  },
+  {
+    "word": "inscrutable",
+    "tier": 1
+  },
+  {
+    "word": "lionize",
+    "tier": 2
+  },
+  {
+    "word": "monotonous",
+    "tier": 2
+  },
+  {
+    "word": "peculiar",
+    "tier": 2
+  },
+  {
+    "word": "premeditate",
+    "tier": 3
+  },
+  {
+    "word": "profligate",
+    "tier": 1
+  },
+  {
+    "word": "reconcile",
+    "tier": 2
+  },
+  {
+    "word": "refine",
+    "tier": 2
+  },
+  {
+    "word": "relinquish",
+    "tier": 2
+  },
+  {
+    "word": "ruminate",
+    "tier": 2
+  },
+  {
+    "word": "skittish",
+    "tier": 3
+  },
+  {
+    "word": "superfluous",
+    "tier": 1
+  },
+  {
+    "word": "synoptic",
+    "tier": 4
+  },
+  {
+    "word": "thorough",
+    "tier": 1
+  },
+  {
+    "word": "visionary",
+    "tier": 1
+  },
+  {
+    "word": "vociferous",
+    "tier": 1
+  },
+  {
+    "word": "acclaim",
+    "tier": 2
+  },
+  {
+    "word": "ascertain",
+    "tier": 2
+  },
+  {
+    "word": "assertive",
+    "tier": 2
+  },
+  {
+    "word": "bogus",
+    "tier": 2
+  },
+  {
+    "word": "cataclysmic",
+    "tier": 3
+  },
+  {
+    "word": "circumscribe",
+    "tier": 2
+  },
+  {
+    "word": "complementary",
+    "tier": 2
+  },
+  {
+    "word": "contentious",
+    "tier": 1
+  },
+  {
+    "word": "disingenuous",
+    "tier": 1
+  },
+  {
+    "word": "divulge",
+    "tier": 2
+  },
+  {
+    "word": "dogmatic",
+    "tier": 1
+  },
+  {
+    "word": "fallacious",
+    "tier": 1
+  },
+  {
+    "word": "foolhardy",
+    "tier": 1
+  },
+  {
+    "word": "hinder",
+    "tier": 1
+  },
+  {
+    "word": "impair",
+    "tier": 2
+  },
+  {
+    "word": "impugn",
+    "tier": 1
+  },
+  {
+    "word": "incessant",
+    "tier": 1
+  },
+  {
+    "word": "inclined",
+    "tier": 2
+  },
+  {
+    "word": "inveterate",
+    "tier": 2
+  },
+  {
+    "word": "miserly",
+    "tier": 1
+  },
+  {
+    "word": "patent",
+    "tier": 1
+  },
+  {
+    "word": "petulant",
+    "tier": 2
+  },
+  {
+    "word": "pithy",
+    "tier": 1
+  },
+  {
+    "word": "pliant",
+    "tier": 1
+  },
+  {
+    "word": "sanctimonious",
+    "tier": 2
+  },
+  {
+    "word": "sound",
+    "tier": 1
+  },
+  {
+    "word": "tarnish",
+    "tier": 2
+  },
+  {
+    "word": "tepid",
+    "tier": 2
+  },
+  {
+    "word": "upbraid",
+    "tier": 2
+  },
+  {
+    "word": "vexation",
+    "tier": 2
+  },
+  {
+    "word": "abet",
+    "tier": 2
+  },
+  {
+    "word": "accessible",
+    "tier": 2
+  },
+  {
+    "word": "acquisitive",
+    "tier": 3
+  },
+  {
+    "word": "amalgamate",
+    "tier": 2
+  },
+  {
+    "word": "attenuate",
+    "tier": 1
+  },
+  {
+    "word": "augment",
+    "tier": 1
+  },
+  {
+    "word": "aversion",
+    "tier": 2
+  },
+  {
+    "word": "blithe",
+    "tier": 2
+  },
+  {
+    "word": "contempt",
+    "tier": 2
+  },
+  {
+    "word": "dawdle",
+    "tier": 3
+  },
+  {
+    "word": "deflect",
+    "tier": 2
+  },
+  {
+    "word": "discount",
+    "tier": 2
+  },
+  {
+    "word": "dissident",
+    "tier": 2
+  },
+  {
+    "word": "efficacious",
+    "tier": 3
+  },
+  {
+    "word": "equitable",
+    "tier": 1
+  },
+  {
+    "word": "erratic",
+    "tier": 1
+  },
+  {
+    "word": "industrious",
+    "tier": 1
+  },
+  {
+    "word": "inform",
+    "tier": 3
+  },
+  {
+    "word": "irksome",
+    "tier": 2
+  },
+  {
+    "word": "manacle",
+    "tier": 4
+  },
+  {
+    "word": "modest",
+    "tier": 2
+  },
+  {
+    "word": "noxious",
+    "tier": 1
+  },
+  {
+    "word": "pernicious",
+    "tier": 1
+  },
+  {
+    "word": "predicament",
+    "tier": 3
+  },
+  {
+    "word": "proficient",
+    "tier": 2
+  },
+  {
+    "word": "prolix",
+    "tier": 1
+  },
+  {
+    "word": "scorn",
+    "tier": 2
+  },
+  {
+    "word": "subordinate",
+    "tier": 2
+  },
+  {
+    "word": "unseemly",
+    "tier": 2
+  },
+  {
+    "word": "veritable",
+    "tier": 2
+  },
+  {
+    "word": "acolyte",
+    "tier": 3
+  },
+  {
+    "word": "anoint",
+    "tier": 3
+  },
+  {
+    "word": "base",
+    "tier": 3
+  },
+  {
+    "word": "coercion",
+    "tier": 2
+  },
+  {
+    "word": "coin",
+    "tier": 2
+  },
+  {
+    "word": "cunning",
+    "tier": 2
+  },
+  {
+    "word": "discomfit",
+    "tier": 3
+  },
+  {
+    "word": "dissent",
+    "tier": 2
+  },
+  {
+    "word": "distill",
+    "tier": 3
+  },
+  {
+    "word": "dubious",
+    "tier": 1
+  },
+  {
+    "word": "ebullient",
+    "tier": 2
+  },
+  {
+    "word": "facetious",
+    "tier": 2
+  },
+  {
+    "word": "fallible",
+    "tier": 2
+  },
+  {
+    "word": "florid",
+    "tier": 2
+  },
+  {
+    "word": "gawky",
+    "tier": 3
+  },
+  {
+    "word": "inveigle",
+    "tier": 3
+  },
+  {
+    "word": "jettison",
+    "tier": 2
+  },
+  {
+    "word": "mendacity",
+    "tier": 2
+  },
+  {
+    "word": "munificent",
+    "tier": 2
+  },
+  {
+    "word": "naive",
+    "tier": 2
+  },
+  {
+    "word": "noble",
+    "tier": 3
+  },
+  {
+    "word": "parochial",
+    "tier": 1
+  },
+  {
+    "word": "pedestrian",
+    "tier": 1
+  },
+  {
+    "word": "prevaricate",
+    "tier": 1
+  },
+  {
+    "word": "prime",
+    "tier": 3
+  },
+  {
+    "word": "radical",
+    "tier": 2
+  },
+  {
+    "word": "recrudescent",
+    "tier": 4
+  },
+  {
+    "word": "temporal",
+    "tier": 3
+  },
+  {
+    "word": "transitory",
+    "tier": 1
+  },
+  {
+    "word": "viable",
+    "tier": 1
+  },
+  {
+    "word": "abreast",
+    "tier": 3
+  },
+  {
+    "word": "confound",
+    "tier": 2
+  },
+  {
+    "word": "digression",
+    "tier": 2
+  },
+  {
+    "word": "discrepancy",
+    "tier": 2
+  },
+  {
+    "word": "duplicitous",
+    "tier": 2
+  },
+  {
+    "word": "expedient",
+    "tier": 1
+  },
+  {
+    "word": "fabricate",
+    "tier": 2
+  },
+  {
+    "word": "glum",
+    "tier": 3
+  },
+  {
+    "word": "harbinger",
+    "tier": 1
+  },
+  {
+    "word": "intrinsic",
+    "tier": 2
+  },
+  {
+    "word": "largesse",
+    "tier": 2
+  },
+  {
+    "word": "libertine",
+    "tier": 3
+  },
+  {
+    "word": "malfeasance",
+    "tier": 3
+  },
+  {
+    "word": "manifest",
+    "tier": 1
+  },
+  {
+    "word": "minute",
+    "tier": 2
+  },
+  {
+    "word": "modish",
+    "tier": 3
+  },
+  {
+    "word": "nascent",
+    "tier": 1
+  },
+  {
+    "word": "perennial",
+    "tier": 2
+  },
+  {
+    "word": "pious",
+    "tier": 2
+  },
+  {
+    "word": "providential",
+    "tier": 3
+  },
+  {
+    "word": "prowess",
+    "tier": 3
+  },
+  {
+    "word": "schism",
+    "tier": 3
+  },
+  {
+    "word": "slander",
+    "tier": 3
+  },
+  {
+    "word": "stalwart",
+    "tier": 2
+  },
+  {
+    "word": "supplication",
+    "tier": 3
+  },
+  {
+    "word": "terse",
+    "tier": 1
+  },
+  {
+    "word": "tirade",
+    "tier": 2
+  },
+  {
+    "word": "universal",
+    "tier": 3
+  },
+  {
+    "word": "vanquish",
+    "tier": 3
+  },
+  {
+    "word": "woeful",
+    "tier": 3
+  },
+  {
+    "word": "abject",
+    "tier": 2
+  },
+  {
+    "word": "amicable",
+    "tier": 2
+  },
+  {
+    "word": "animosity",
+    "tier": 1
+  },
+  {
+    "word": "aver",
+    "tier": 3
+  },
+  {
+    "word": "barrage",
+    "tier": 3
+  },
+  {
+    "word": "cathartic",
+    "tier": 2
+  },
+  {
+    "word": "decipher",
+    "tier": 2
+  },
+  {
+    "word": "delusion",
+    "tier": 2
+  },
+  {
+    "word": "dispense",
+    "tier": 3
+  },
+  {
+    "word": "eloquent",
+    "tier": 1
+  },
+  {
+    "word": "enthrall",
+    "tier": 2
+  },
+  {
+    "word": "eradicate",
+    "tier": 2
+  },
+  {
+    "word": "fledgling",
+    "tier": 2
+  },
+  {
+    "word": "fortitude",
+    "tier": 2
+  },
+  {
+    "word": "fortuitous",
+    "tier": 2
+  },
+  {
+    "word": "goad",
+    "tier": 2
+  },
+  {
+    "word": "imminent",
+    "tier": 2
+  },
+  {
+    "word": "incontrovertible",
+    "tier": 2
+  },
+  {
+    "word": "itinerant",
+    "tier": 3
+  },
+  {
+    "word": "magnanimous",
+    "tier": 1
+  },
+  {
+    "word": "meritorious",
+    "tier": 2
+  },
+  {
+    "word": "mutiny",
+    "tier": 3
+  },
+  {
+    "word": "paradoxical",
+    "tier": 1
+  },
+  {
+    "word": "perseverance",
+    "tier": 2
+  },
+  {
+    "word": "render",
+    "tier": 3
+  },
+  {
+    "word": "repertoire",
+    "tier": 3
+  },
+  {
+    "word": "resilient",
+    "tier": 1
+  },
+  {
+    "word": "resolute",
+    "tier": 1
+  },
+  {
+    "word": "supple",
+    "tier": 3
+  },
+  {
+    "word": "valor",
+    "tier": 3
+  },
+  {
+    "word": "arresting",
+    "tier": 2
+  },
+  {
+    "word": "chastise",
+    "tier": 2
+  },
+  {
+    "word": "economy",
+    "tier": 3
+  },
+  {
+    "word": "elementary",
+    "tier": 3
+  },
+  {
+    "word": "embellish",
+    "tier": 2
+  },
+  {
+    "word": "euphoric",
+    "tier": 2
+  },
+  {
+    "word": "exonerate",
+    "tier": 1
+  },
+  {
+    "word": "extrapolate",
+    "tier": 2
+  },
+  {
+    "word": "falter",
+    "tier": 2
+  },
+  {
+    "word": "fervent",
+    "tier": 1
+  },
+  {
+    "word": "foment",
+    "tier": 1
+  },
+  {
+    "word": "gaffe",
+    "tier": 3
+  },
+  {
+    "word": "heterodox",
+    "tier": 1
+  },
+  {
+    "word": "histrionic",
+    "tier": 2
+  },
+  {
+    "word": "implicit",
+    "tier": 1
+  },
+  {
+    "word": "inviolate",
+    "tier": 3
+  },
+  {
+    "word": "liability",
+    "tier": 3
+  },
+  {
+    "word": "obstinate",
+    "tier": 1
+  },
+  {
+    "word": "painstaking",
+    "tier": 1
+  },
+  {
+    "word": "phlegmatic",
+    "tier": 2
+  },
+  {
+    "word": "prodigious",
+    "tier": 2
+  },
+  {
+    "word": "propensity",
+    "tier": 2
+  },
+  {
+    "word": "qualm",
+    "tier": 2
+  },
+  {
+    "word": "renege",
+    "tier": 2
+  },
+  {
+    "word": "temper",
+    "tier": 1
+  },
+  {
+    "word": "tentative",
+    "tier": 2
+  },
+  {
+    "word": "unprecedented",
+    "tier": 1
+  },
+  {
+    "word": "vivacious",
+    "tier": 2
+  },
+  {
+    "word": "allusive",
+    "tier": 2
+  },
+  {
+    "word": "astute",
+    "tier": 2
+  },
+  {
+    "word": "commence",
+    "tier": 3
+  },
+  {
+    "word": "convalescent",
+    "tier": 3
+  },
+  {
+    "word": "curb",
+    "tier": 2
+  },
+  {
+    "word": "decry",
+    "tier": 1
+  },
+  {
+    "word": "duress",
+    "tier": 2
+  },
+  {
+    "word": "evoke",
+    "tier": 2
+  },
+  {
+    "word": "fawn",
+    "tier": 2
+  },
+  {
+    "word": "fret",
+    "tier": 3
+  },
+  {
+    "word": "glib",
+    "tier": 2
+  },
+  {
+    "word": "headstrong",
+    "tier": 3
+  },
+  {
+    "word": "intermittent",
+    "tier": 2
+  },
+  {
+    "word": "ire",
+    "tier": 2
+  },
+  {
+    "word": "languid",
+    "tier": 1
+  },
+  {
+    "word": "lull",
+    "tier": 3
+  },
+  {
+    "word": "mettlesome",
+    "tier": 3
+  },
+  {
+    "word": "mollify",
+    "tier": 1
+  },
+  {
+    "word": "neutralize",
+    "tier": 2
+  },
+  {
+    "word": "nonplussed",
+    "tier": 2
+  },
+  {
+    "word": "precipitous",
+    "tier": 2
+  },
+  {
+    "word": "pretentious",
+    "tier": 2
+  },
+  {
+    "word": "profound",
+    "tier": 1
+  },
+  {
+    "word": "propagate",
+    "tier": 2
+  },
+  {
+    "word": "recourse",
+    "tier": 3
+  },
+  {
+    "word": "refute",
+    "tier": 1
+  },
+  {
+    "word": "regress",
+    "tier": 2
+  },
+  {
+    "word": "repercussion",
+    "tier": 2
+  },
+  {
+    "word": "replenish",
+    "tier": 3
+  },
+  {
+    "word": "vigilant",
+    "tier": 2
+  },
+  {
+    "word": "assail",
+    "tier": 3
+  },
+  {
+    "word": "benevolent",
+    "tier": 1
+  },
+  {
+    "word": "berate",
+    "tier": 2
+  },
+  {
+    "word": "buoyant",
+    "tier": 2
+  },
+  {
+    "word": "buttress",
+    "tier": 1
+  },
+  {
+    "word": "condone",
+    "tier": 2
+  },
+  {
+    "word": "contravene",
+    "tier": 2
+  },
+  {
+    "word": "denounce",
+    "tier": 1
+  },
+  {
+    "word": "despotic",
+    "tier": 2
+  },
+  {
+    "word": "deviate",
+    "tier": 2
+  },
+  {
+    "word": "disinterested",
+    "tier": 1
+  },
+  {
+    "word": "escalate",
+    "tier": 1
+  },
+  {
+    "word": "exorcise",
+    "tier": 3
+  },
+  {
+    "word": "finicky",
+    "tier": 3
+  },
+  {
+    "word": "foil",
+    "tier": 2
+  },
+  {
+    "word": "intertwine",
+    "tier": 3
+  },
+  {
+    "word": "inundate",
+    "tier": 2
+  },
+  {
+    "word": "ironclad",
+    "tier": 3
+  },
+  {
+    "word": "jeopardize",
+    "tier": 2
+  },
+  {
+    "word": "mercurial",
+    "tier": 1
+  },
+  {
+    "word": "oblivious",
+    "tier": 1
+  },
+  {
+    "word": "perpetrate",
+    "tier": 3
+  },
+  {
+    "word": "plaintive",
+    "tier": 2
+  },
+  {
+    "word": "poignant",
+    "tier": 1
+  },
+  {
+    "word": "quiescent",
+    "tier": 2
+  },
+  {
+    "word": "reiterate",
+    "tier": 2
+  },
+  {
+    "word": "subside",
+    "tier": 2
+  },
+  {
+    "word": "subsume",
+    "tier": 3
+  },
+  {
+    "word": "surmount",
+    "tier": 3
+  },
+  {
+    "word": "tangential",
+    "tier": 1
+  },
+  {
+    "word": "adept",
+    "tier": 2
+  },
+  {
+    "word": "adverse",
+    "tier": 1
+  },
+  {
+    "word": "appropriate",
+    "tier": 2
+  },
+  {
+    "word": "archetype",
+    "tier": 2
+  },
+  {
+    "word": "articulate",
+    "tier": 1
+  },
+  {
+    "word": "auspicious",
+    "tier": 1
+  },
+  {
+    "word": "bereft",
+    "tier": 2
+  },
+  {
+    "word": "captious",
+    "tier": 3
+  },
+  {
+    "word": "conclusive",
+    "tier": 2
+  },
+  {
+    "word": "conspire",
+    "tier": 3
+  },
+  {
+    "word": "delineate",
+    "tier": 1
+  },
+  {
+    "word": "disentangle",
+    "tier": 3
+  },
+  {
+    "word": "exhort",
+    "tier": 2
+  },
+  {
+    "word": "frailty",
+    "tier": 3
+  },
+  {
+    "word": "grievance",
+    "tier": 2
+  },
+  {
+    "word": "harangue",
+    "tier": 2
+  },
+  {
+    "word": "ploy",
+    "tier": 3
+  },
+  {
+    "word": "poise",
+    "tier": 3
+  },
+  {
+    "word": "pomposity",
+    "tier": 3
+  },
+  {
+    "word": "proxy",
+    "tier": 3
+  },
+  {
+    "word": "relent",
+    "tier": 2
+  },
+  {
+    "word": "rhetoric",
+    "tier": 2
+  },
+  {
+    "word": "rigor",
+    "tier": 2
+  },
+  {
+    "word": "sparse",
+    "tier": 1
+  },
+  {
+    "word": "steadfast",
+    "tier": 1
+  },
+  {
+    "word": "suspect",
+    "tier": 2
+  },
+  {
+    "word": "tedious",
+    "tier": 2
+  },
+  {
+    "word": "vitality",
+    "tier": 2
+  },
+  {
+    "word": "whimsical",
+    "tier": 2
+  },
+  {
+    "word": "yield",
+    "tier": 2
+  },
+  {
+    "word": "apprehension",
+    "tier": 2
+  },
+  {
+    "word": "ardent",
+    "tier": 1
+  },
+  {
+    "word": "axiomatic",
+    "tier": 2
+  },
+  {
+    "word": "cease",
+    "tier": 2
+  },
+  {
+    "word": "conducive",
+    "tier": 2
+  },
+  {
+    "word": "corporeal",
+    "tier": 3
+  },
+  {
+    "word": "doctrinaire",
+    "tier": 1
+  },
+  {
+    "word": "eclectic",
+    "tier": 1
+  },
+  {
+    "word": "equanimity",
+    "tier": 1
+  },
+  {
+    "word": "exorbitant",
+    "tier": 2
+  },
+  {
+    "word": "fickle",
+    "tier": 1
+  },
+  {
+    "word": "figurative",
+    "tier": 2
+  },
+  {
+    "word": "flustered",
+    "tier": 3
+  },
+  {
+    "word": "gullible",
+    "tier": 3
+  },
+  {
+    "word": "idiosyncratic",
+    "tier": 2
+  },
+  {
+    "word": "incidental",
+    "tier": 3
+  },
+  {
+    "word": "ingrained",
+    "tier": 3
+  },
+  {
+    "word": "insolent",
+    "tier": 2
+  },
+  {
+    "word": "lampoon",
+    "tier": 2
+  },
+  {
+    "word": "lavish",
+    "tier": 2
+  },
+  {
+    "word": "lugubrious",
+    "tier": 3
+  },
+  {
+    "word": "macabre",
+    "tier": 3
+  },
+  {
+    "word": "morose",
+    "tier": 2
+  },
+  {
+    "word": "officious",
+    "tier": 2
+  },
+  {
+    "word": "ramification",
+    "tier": 2
+  },
+  {
+    "word": "serene",
+    "tier": 2
+  },
+  {
+    "word": "supplant",
+    "tier": 1
+  },
+  {
+    "word": "tacit",
+    "tier": 1
+  },
+  {
+    "word": "transcend",
+    "tier": 2
+  },
+  {
+    "word": "treatise",
+    "tier": 3
+  },
+  {
+    "word": "antagonize",
+    "tier": 1
+  },
+  {
+    "word": "barren",
+    "tier": 2
+  },
+  {
+    "word": "bombastic",
+    "tier": 2
+  },
+  {
+    "word": "cajole",
+    "tier": 2
+  },
+  {
+    "word": "chary",
+    "tier": 2
+  },
+  {
+    "word": "curmudgeon",
+    "tier": 3
+  },
+  {
+    "word": "dirge",
+    "tier": 3
+  },
+  {
+    "word": "estimable",
+    "tier": 3
+  },
+  {
+    "word": "euphemism",
+    "tier": 2
+  },
+  {
+    "word": "excoriate",
+    "tier": 2
+  },
+  {
+    "word": "exigent",
+    "tier": 2
+  },
+  {
+    "word": "haughty",
+    "tier": 1
+  },
+  {
+    "word": "heady",
+    "tier": 3
+  },
+  {
+    "word": "imperturbable",
+    "tier": 2
+  },
+  {
+    "word": "implacable",
+    "tier": 1
+  },
+  {
+    "word": "miscreant",
+    "tier": 3
+  },
+  {
+    "word": "peccadillo",
+    "tier": 3
+  },
+  {
+    "word": "philistine",
+    "tier": 3
+  },
+  {
+    "word": "relegate",
+    "tier": 2
+  },
+  {
+    "word": "repugnant",
+    "tier": 2
+  },
+  {
+    "word": "sentimental",
+    "tier": 2
+  },
+  {
+    "word": "squander",
+    "tier": 2
+  },
+  {
+    "word": "swindle",
+    "tier": 3
+  },
+  {
+    "word": "tangible",
+    "tier": 2
+  },
+  {
+    "word": "turpitude",
+    "tier": 3
+  },
+  {
+    "word": "unalloyed",
+    "tier": 3
+  },
+  {
+    "word": "undercut",
+    "tier": 2
+  },
+  {
+    "word": "wheedle",
+    "tier": 3
+  },
+  {
+    "word": "xenophobic",
+    "tier": 3
+  },
+  {
+    "word": "abeyance",
+    "tier": 3
+  },
+  {
+    "word": "abstract",
+    "tier": 1
+  },
+  {
+    "word": "affront",
+    "tier": 3
+  },
+  {
+    "word": "agitate",
+    "tier": 2
+  },
+  {
+    "word": "august",
+    "tier": 3
+  },
+  {
+    "word": "burnish",
+    "tier": 3
+  },
+  {
+    "word": "coy",
+    "tier": 3
+  },
+  {
+    "word": "deprecate",
+    "tier": 2
+  },
+  {
+    "word": "disdain",
+    "tier": 2
+  },
+  {
+    "word": "disperse",
+    "tier": 3
+  },
+  {
+    "word": "distend",
+    "tier": 4
+  },
+  {
+    "word": "endemic",
+    "tier": 1
+  },
+  {
+    "word": "enmity",
+    "tier": 2
+  },
+  {
+    "word": "gauche",
+    "tier": 2
+  },
+  {
+    "word": "hysterical",
+    "tier": 3
+  },
+  {
+    "word": "impudent",
+    "tier": 3
+  },
+  {
+    "word": "inchoate",
+    "tier": 2
+  },
+  {
+    "word": "penchant",
+    "tier": 2
+  },
+  {
+    "word": "quandary",
+    "tier": 2
+  },
+  {
+    "word": "quarantine",
+    "tier": 3
+  },
+  {
+    "word": "quash",
+    "tier": 2
+  },
+  {
+    "word": "quibble",
+    "tier": 3
+  },
+  {
+    "word": "ravage",
+    "tier": 3
+  },
+  {
+    "word": "recant",
+    "tier": 2
+  },
+  {
+    "word": "redoubtable",
+    "tier": 3
+  },
+  {
+    "word": "retiring",
+    "tier": 3
+  },
+  {
+    "word": "shrill",
+    "tier": 3
+  },
+  {
+    "word": "sophistry",
+    "tier": 3
+  },
+  {
+    "word": "substantiate",
+    "tier": 1
+  },
+  {
+    "word": "wily",
+    "tier": 2
+  },
+  {
+    "word": "abscond",
+    "tier": 2
+  },
+  {
+    "word": "apogee",
+    "tier": 3
+  },
+  {
+    "word": "aspersion",
+    "tier": 3
+  },
+  {
+    "word": "bawdy",
+    "tier": 4
+  },
+  {
+    "word": "chagrin",
+    "tier": 3
+  },
+  {
+    "word": "collude",
+    "tier": 2
+  },
+  {
+    "word": "commiserate",
+    "tier": 3
+  },
+  {
+    "word": "conflagration",
+    "tier": 4
+  },
+  {
+    "word": "contretemps",
+    "tier": 4
+  },
+  {
+    "word": "conviction",
+    "tier": 3
+  },
+  {
+    "word": "croon",
+    "tier": 4
+  },
+  {
+    "word": "depose",
+    "tier": 3
+  },
+  {
+    "word": "detente",
+    "tier": 3
+  },
+  {
+    "word": "dowdy",
+    "tier": 4
+  },
+  {
+    "word": "echelon",
+    "tier": 3
+  },
+  {
+    "word": "ennui",
+    "tier": 3
+  },
+  {
+    "word": "expatiate",
+    "tier": 4
+  },
+  {
+    "word": "fraught",
+    "tier": 2
+  },
+  {
+    "word": "fulcrum",
+    "tier": 4
+  },
+  {
+    "word": "imbroglio",
+    "tier": 3
+  },
+  {
+    "word": "jocund",
+    "tier": 4
+  },
+  {
+    "word": "languish",
+    "tier": 2
+  },
+  {
+    "word": "nadir",
+    "tier": 3
+  },
+  {
+    "word": "nimble",
+    "tier": 3
+  },
+  {
+    "word": "ominous",
+    "tier": 1
+  },
+  {
+    "word": "outlandish",
+    "tier": 3
+  },
+  {
+    "word": "propitious",
+    "tier": 1
+  },
+  {
+    "word": "prurient",
+    "tier": 4
+  },
+  {
+    "word": "sadistic",
+    "tier": 3
+  },
+  {
+    "word": "zenith",
+    "tier": 3
+  },
+  {
+    "word": "aberrant",
+    "tier": 2
+  },
+  {
+    "word": "abide",
+    "tier": 3
+  },
+  {
+    "word": "bravado",
+    "tier": 3
+  },
+  {
+    "word": "callow",
+    "tier": 2
+  },
+  {
+    "word": "capitulate",
+    "tier": 2
+  },
+  {
+    "word": "cogitate",
+    "tier": 3
+  },
+  {
+    "word": "deportment",
+    "tier": 3
+  },
+  {
+    "word": "extemporize",
+    "tier": 3
+  },
+  {
+    "word": "factious",
+    "tier": 3
+  },
+  {
+    "word": "fallow",
+    "tier": 2
+  },
+  {
+    "word": "feint",
+    "tier": 3
+  },
+  {
+    "word": "flagrant",
+    "tier": 2
+  },
+  {
+    "word": "gratuitous",
+    "tier": 2
+  },
+  {
+    "word": "grovel",
+    "tier": 3
+  },
+  {
+    "word": "indecorous",
+    "tier": 3
+  },
+  {
+    "word": "intrigue",
+    "tier": 2
+  },
+  {
+    "word": "nominal",
+    "tier": 2
+  },
+  {
+    "word": "obdurate",
+    "tier": 1
+  },
+  {
+    "word": "obstreperous",
+    "tier": 3
+  },
+  {
+    "word": "odious",
+    "tier": 2
+  },
+  {
+    "word": "plucky",
+    "tier": 3
+  },
+  {
+    "word": "precocious",
+    "tier": 1
+  },
+  {
+    "word": "remuneration",
+    "tier": 3
+  },
+  {
+    "word": "slovenly",
+    "tier": 3
+  },
+  {
+    "word": "soliloquy",
+    "tier": 3
+  },
+  {
+    "word": "spurn",
+    "tier": 2
+  },
+  {
+    "word": "stolid",
+    "tier": 2
+  },
+  {
+    "word": "temerity",
+    "tier": 2
+  },
+  {
+    "word": "tenuous",
+    "tier": 1
+  },
+  {
+    "word": "verve",
+    "tier": 3
+  },
+  {
+    "word": "abrogate",
+    "tier": 2
+  },
+  {
+    "word": "aghast",
+    "tier": 3
+  },
+  {
+    "word": "apprise",
+    "tier": 3
+  },
+  {
+    "word": "beguile",
+    "tier": 2
+  },
+  {
+    "word": "boon",
+    "tier": 3
+  },
+  {
+    "word": "callous",
+    "tier": 2
+  },
+  {
+    "word": "coddle",
+    "tier": 3
+  },
+  {
+    "word": "crescendo",
+    "tier": 3
+  },
+  {
+    "word": "extenuating",
+    "tier": 2
+  },
+  {
+    "word": "frenetic",
+    "tier": 2
+  },
+  {
+    "word": "fringe",
+    "tier": 3
+  },
+  {
+    "word": "hapless",
+    "tier": 2
+  },
+  {
+    "word": "immaculate",
+    "tier": 3
+  },
+  {
+    "word": "obfuscate",
+    "tier": 2
+  },
+  {
+    "word": "ossify",
+    "tier": 3
+  },
+  {
+    "word": "pastiche",
+    "tier": 4
+  },
+  {
+    "word": "perspicacious",
+    "tier": 3
+  },
+  {
+    "word": "ponderous",
+    "tier": 2
+  },
+  {
+    "word": "recluse",
+    "tier": 3
+  },
+  {
+    "word": "retaliate",
+    "tier": 3
+  },
+  {
+    "word": "rhapsody",
+    "tier": 4
+  },
+  {
+    "word": "serendipitous",
+    "tier": 2
+  },
+  {
+    "word": "shirk",
+    "tier": 2
+  },
+  {
+    "word": "sinecure",
+    "tier": 3
+  },
+  {
+    "word": "sinuous",
+    "tier": 3
+  },
+  {
+    "word": "sordid",
+    "tier": 2
+  },
+  {
+    "word": "stanch",
+    "tier": 3
+  },
+  {
+    "word": "surfeit",
+    "tier": 2
+  },
+  {
+    "word": "ulterior",
+    "tier": 2
+  },
+  {
+    "word": "voluble",
+    "tier": 3
+  },
+  {
+    "word": "abstruse",
+    "tier": 1
+  },
+  {
+    "word": "auxiliary",
+    "tier": 3
+  },
+  {
+    "word": "caricature",
+    "tier": 2
+  },
+  {
+    "word": "depravity",
+    "tier": 2
+  },
+  {
+    "word": "dilettante",
+    "tier": 2
+  },
+  {
+    "word": "effrontery",
+    "tier": 2
+  },
+  {
+    "word": "encroach",
+    "tier": 2
+  },
+  {
+    "word": "endow",
+    "tier": 3
+  },
+  {
+    "word": "entreat",
+    "tier": 2
+  },
+  {
+    "word": "gregarious",
+    "tier": 1
+  },
+  {
+    "word": "indictment",
+    "tier": 2
+  },
+  {
+    "word": "indignant",
+    "tier": 2
+  },
+  {
+    "word": "ineluctable",
+    "tier": 4
+  },
+  {
+    "word": "inquisitive",
+    "tier": 3
+  },
+  {
+    "word": "latitude",
+    "tier": 2
+  },
+  {
+    "word": "levity",
+    "tier": 2
+  },
+  {
+    "word": "malevolent",
+    "tier": 2
+  },
+  {
+    "word": "mediate",
+    "tier": 2
+  },
+  {
+    "word": "occlude",
+    "tier": 4
+  },
+  {
+    "word": "pacify",
+    "tier": 2
+  },
+  {
+    "word": "paragon",
+    "tier": 2
+  },
+  {
+    "word": "patronize",
+    "tier": 3
+  },
+  {
+    "word": "penurious",
+    "tier": 2
+  },
+  {
+    "word": "piquant",
+    "tier": 3
+  },
+  {
+    "word": "rampant",
+    "tier": 1
+  },
+  {
+    "word": "remote",
+    "tier": 3
+  },
+  {
+    "word": "reprobate",
+    "tier": 3
+  },
+  {
+    "word": "turbid",
+    "tier": 3
+  },
+  {
+    "word": "turgid",
+    "tier": 3
+  },
+  {
+    "word": "vacuous",
+    "tier": 2
+  },
+  {
+    "word": "aberration",
+    "tier": 2
+  },
+  {
+    "word": "aboveboard",
+    "tier": 3
+  },
+  {
+    "word": "abysmal",
+    "tier": 3
+  },
+  {
+    "word": "accolade",
+    "tier": 2
+  },
+  {
+    "word": "acerbic",
+    "tier": 2
+  },
+  {
+    "word": "acme",
+    "tier": 3
+  },
+  {
+    "word": "acrimony",
+    "tier": 2
+  },
+  {
+    "word": "adamant",
+    "tier": 2
+  },
+  {
+    "word": "adjudicate",
+    "tier": 3
+  },
+  {
+    "word": "admonitory",
+    "tier": 3
+  },
+  {
+    "word": "aesthete",
+    "tier": 3
+  },
+  {
+    "word": "affable",
+    "tier": 2
+  },
+  {
+    "word": "affluent",
+    "tier": 3
+  },
+  {
+    "word": "afford",
+    "tier": 3
+  },
+  {
+    "word": "altruism",
+    "tier": 2
+  },
+  {
+    "word": "amalgam",
+    "tier": 3
+  },
+  {
+    "word": "ambiguous",
+    "tier": 1
+  },
+  {
+    "word": "amiable",
+    "tier": 2
+  },
+  {
+    "word": "amply",
+    "tier": 3
+  },
+  {
+    "word": "amuck",
+    "tier": 4
+  },
+  {
+    "word": "anachronism",
+    "tier": 2
+  },
+  {
+    "word": "anathema",
+    "tier": 2
+  },
+  {
+    "word": "anemic",
+    "tier": 3
+  },
+  {
+    "word": "anodyne",
+    "tier": 2
+  },
+  {
+    "word": "anomaly",
+    "tier": 2
+  },
+  {
+    "word": "antics",
+    "tier": 4
+  },
+  {
+    "word": "antiquated",
+    "tier": 1
+  },
+  {
+    "word": "antithetical",
+    "tier": 2
+  },
+  {
+    "word": "apathetic",
+    "tier": 1
+  },
+  {
+    "word": "apex",
+    "tier": 3
+  },
+  {
+    "word": "aphorism",
+    "tier": 3
+  },
+  {
+    "word": "aphoristic",
+    "tier": 3
+  },
+  {
+    "word": "aplomb",
+    "tier": 2
+  },
+  {
+    "word": "apocryphal",
+    "tier": 2
+  },
+  {
+    "word": "apostate",
+    "tier": 3
+  },
+  {
+    "word": "apothegm",
+    "tier": 4
+  },
+  {
+    "word": "apotheosis",
+    "tier": 4
+  },
+  {
+    "word": "appreciable",
+    "tier": 3
+  },
+  {
+    "word": "approbatory",
+    "tier": 4
+  },
+  {
+    "word": "appurtenant",
+    "tier": 4
+  },
+  {
+    "word": "arch",
+    "tier": 3
+  },
+  {
+    "word": "arrant",
+    "tier": 4
+  },
+  {
+    "word": "arriviste",
+    "tier": 4
+  },
+  {
+    "word": "arrogate",
+    "tier": 4
+  },
+  {
+    "word": "artful",
+    "tier": 3
+  },
+  {
+    "word": "artifice",
+    "tier": 3
+  },
+  {
+    "word": "ascendancy",
+    "tier": 2
+  },
+  {
+    "word": "askance",
+    "tier": 3
+  },
+  {
+    "word": "asperity",
+    "tier": 3
+  },
+  {
+    "word": "assiduously",
+    "tier": 3
+  },
+  {
+    "word": "atavism",
+    "tier": 4
+  },
+  {
+    "word": "audacity",
+    "tier": 2
+  },
+  {
+    "word": "autocratic",
+    "tier": 3
+  },
+  {
+    "word": "autonomously",
+    "tier": 3
+  },
+  {
+    "word": "avarice",
+    "tier": 2
+  },
+  {
+    "word": "avert",
+    "tier": 2
+  },
+  {
+    "word": "avid",
+    "tier": 2
+  },
+  {
+    "word": "badger",
+    "tier": 3
+  },
+  {
+    "word": "baleful",
+    "tier": 3
+  },
+  {
+    "word": "balk",
+    "tier": 2
+  },
+  {
+    "word": "banality",
+    "tier": 3
+  },
+  {
+    "word": "bastardize",
+    "tier": 4
+  },
+  {
+    "word": "beatific",
+    "tier": 4
+  },
+  {
+    "word": "becoming",
+    "tier": 3
+  },
+  {
+    "word": "beg",
+    "tier": 4
+  },
+  {
+    "word": "begrudge",
+    "tier": 3
+  },
+  {
+    "word": "behoove",
+    "tier": 4
+  },
+  {
+    "word": "belittle",
+    "tier": 2
+  },
+  {
+    "word": "bellicose",
+    "tier": 2
+  },
+  {
+    "word": "bemoan",
+    "tier": 3
+  },
+  {
+    "word": "benighted",
+    "tier": 3
+  },
+  {
+    "word": "besiege",
+    "tier": 3
+  },
+  {
+    "word": "besmirch",
+    "tier": 3
+  },
+  {
+    "word": "besotted",
+    "tier": 4
+  },
+  {
+    "word": "bilious",
+    "tier": 4
+  },
+  {
+    "word": "blatant",
+    "tier": 2
+  },
+  {
+    "word": "bleak",
+    "tier": 3
+  },
+  {
+    "word": "blinkered",
+    "tier": 4
+  },
+  {
+    "word": "bowdlerize",
+    "tier": 4
+  },
+  {
+    "word": "bristle",
+    "tier": 3
+  },
+  {
+    "word": "broadside",
+    "tier": 4
+  },
+  {
+    "word": "bromide",
+    "tier": 4
+  },
+  {
+    "word": "browbeat",
+    "tier": 3
+  },
+  {
+    "word": "brusquely",
+    "tier": 4
+  },
+  {
+    "word": "buck",
+    "tier": 4
+  },
+  {
+    "word": "bumbling",
+    "tier": 4
+  },
+  {
+    "word": "cadaverous",
+    "tier": 4
+  },
+  {
+    "word": "canard",
+    "tier": 4
+  },
+  {
+    "word": "cardinal",
+    "tier": 3
+  },
+  {
+    "word": "carp",
+    "tier": 4
+  },
+  {
+    "word": "cataclysm",
+    "tier": 3
+  },
+  {
+    "word": "catalyst",
+    "tier": 2
+  },
+  {
+    "word": "catholic",
+    "tier": 3
+  },
+  {
+    "word": "cede",
+    "tier": 2
+  },
+  {
+    "word": "celerity",
+    "tier": 3
+  },
+  {
+    "word": "censor",
+    "tier": 3
+  },
+  {
+    "word": "champion",
+    "tier": 2
+  },
+  {
+    "word": "charlatan",
+    "tier": 2
+  },
+  {
+    "word": "chauvinism",
+    "tier": 3
+  },
+  {
+    "word": "chauvinist",
+    "tier": 3
+  },
+  {
+    "word": "check",
+    "tier": 3
+  },
+  {
+    "word": "checkered",
+    "tier": 3
+  },
+  {
+    "word": "chimera",
+    "tier": 2
+  },
+  {
+    "word": "choleric",
+    "tier": 3
+  },
+  {
+    "word": "chortle",
+    "tier": 3
+  },
+  {
+    "word": "circumvent",
+    "tier": 2
+  },
+  {
+    "word": "clemency",
+    "tier": 3
+  },
+  {
+    "word": "cohesive",
+    "tier": 2
+  },
+  {
+    "word": "collusion",
+    "tier": 2
+  },
+  {
+    "word": "colossal",
+    "tier": 3
+  },
+  {
+    "word": "commendable",
+    "tier": 3
+  },
+  {
+    "word": "complaisant",
+    "tier": 3
+  },
+  {
+    "word": "complicit",
+    "tier": 2
+  },
+  {
+    "word": "compound",
+    "tier": 3
+  },
+  {
+    "word": "concede",
+    "tier": 2
+  },
+  {
+    "word": "conciliate",
+    "tier": 2
+  },
+  {
+    "word": "concomitant",
+    "tier": 4
+  },
+  {
+    "word": "conflate",
+    "tier": 2
+  },
+  {
+    "word": "conniving",
+    "tier": 4
+  },
+  {
+    "word": "consecrate",
+    "tier": 3
+  },
+  {
+    "word": "constituent",
+    "tier": 3
+  },
+  {
+    "word": "constraint",
+    "tier": 3
+  },
+  {
+    "word": "consummate",
+    "tier": 4
+  },
+  {
+    "word": "contemptuous",
+    "tier": 2
+  },
+  {
+    "word": "contingent",
+    "tier": 3
+  },
+  {
+    "word": "contrition",
+    "tier": 3
+  },
+  {
+    "word": "contrive",
+    "tier": 2
+  },
+  {
+    "word": "conundrum",
+    "tier": 2
+  },
+  {
+    "word": "cornucopia",
+    "tier": 4
+  },
+  {
+    "word": "corollary",
+    "tier": 4
+  },
+  {
+    "word": "coterminous",
+    "tier": 4
+  },
+  {
+    "word": "countermand",
+    "tier": 4
+  },
+  {
+    "word": "cow",
+    "tier": 4
+  },
+  {
+    "word": "credence",
+    "tier": 3
+  },
+  {
+    "word": "creditable",
+    "tier": 3
+  },
+  {
+    "word": "credulity",
+    "tier": 4
+  },
+  {
+    "word": "cryptic",
+    "tier": 1
+  },
+  {
+    "word": "crystallize",
+    "tier": 4
+  },
+  {
+    "word": "culminate",
+    "tier": 2
+  },
+  {
+    "word": "culpability",
+    "tier": 3
+  },
+  {
+    "word": "cupidity",
+    "tier": 4
+  },
+  {
+    "word": "debase",
+    "tier": 2
+  },
+  {
+    "word": "debonair",
+    "tier": 4
+  },
+  {
+    "word": "decimation",
+    "tier": 4
+  },
+  {
+    "word": "decorous",
+    "tier": 3
+  },
+  {
+    "word": "deferential",
+    "tier": 2
+  },
+  {
+    "word": "defray",
+    "tier": 4
+  },
+  {
+    "word": "degrade",
+    "tier": 2
+  },
+  {
+    "word": "deign",
+    "tier": 4
+  },
+  {
+    "word": "delegate",
+    "tier": 3
+  },
+  {
+    "word": "demean",
+    "tier": 3
+  },
+  {
+    "word": "demonstrative",
+    "tier": 4
+  },
+  {
+    "word": "demure",
+    "tier": 3
+  },
+  {
+    "word": "denigrate",
+    "tier": 2
+  },
+  {
+    "word": "denote",
+    "tier": 3
+  },
+  {
+    "word": "denouement",
+    "tier": 4
+  },
+  {
+    "word": "derelict",
+    "tier": 4
+  },
+  {
+    "word": "derisive",
+    "tier": 2
+  },
+  {
+    "word": "derive",
+    "tier": 3
+  },
+  {
+    "word": "derogatory",
+    "tier": 3
+  },
+  {
+    "word": "desecrate",
+    "tier": 4
+  },
+  {
+    "word": "desiccated",
+    "tier": 4
+  },
+  {
+    "word": "desideratum",
+    "tier": 4
+  },
+  {
+    "word": "despot",
+    "tier": 2
+  },
+  {
+    "word": "destitute",
+    "tier": 4
+  },
+  {
+    "word": "deter",
+    "tier": 2
+  },
+  {
+    "word": "detrimental",
+    "tier": 2
+  },
+  {
+    "word": "devolve",
+    "tier": 4
+  },
+  {
+    "word": "diabolical",
+    "tier": 4
+  },
+  {
+    "word": "dictatorial",
+    "tier": 3
+  },
+  {
+    "word": "differentiate",
+    "tier": 3
+  },
+  {
+    "word": "dilapidated",
+    "tier": 4
+  },
+  {
+    "word": "diligent",
+    "tier": 1
+  },
+  {
+    "word": "disabuse",
+    "tier": 3
+  },
+  {
+    "word": "disaffected",
+    "tier": 3
+  },
+  {
+    "word": "discord",
+    "tier": 2
+  },
+  {
+    "word": "discrete",
+    "tier": 1
+  },
+  {
+    "word": "discriminate",
+    "tier": 2
+  },
+  {
+    "word": "discursive",
+    "tier": 1
+  },
+  {
+    "word": "disenfranchise",
+    "tier": 3
+  },
+  {
+    "word": "disheartened",
+    "tier": 3
+  },
+  {
+    "word": "dispassionate",
+    "tier": 2
+  },
+  {
+    "word": "dispatch",
+    "tier": 3
+  },
+  {
+    "word": "dispensation",
+    "tier": 4
+  },
+  {
+    "word": "dissipate",
+    "tier": 4
+  },
+  {
+    "word": "dissolution",
+    "tier": 4
+  },
+  {
+    "word": "docile",
+    "tier": 2
+  },
+  {
+    "word": "dog",
+    "tier": 4
+  },
+  {
+    "word": "doleful",
+    "tier": 4
+  },
+  {
+    "word": "dolorous",
+    "tier": 4
+  },
+  {
+    "word": "doughty",
+    "tier": 4
+  },
+  {
+    "word": "dovetail",
+    "tier": 4
+  },
+  {
+    "word": "duplicity",
+    "tier": 3
+  },
+  {
+    "word": "economical",
+    "tier": 3
+  },
+  {
+    "word": "edifying",
+    "tier": 4
+  },
+  {
+    "word": "effervescent",
+    "tier": 4
+  },
+  {
+    "word": "egotist",
+    "tier": 4
+  },
+  {
+    "word": "eke",
+    "tier": 4
+  },
+  {
+    "word": "elaborate",
+    "tier": 3
+  },
+  {
+    "word": "elegiac",
+    "tier": 4
+  },
+  {
+    "word": "elude",
+    "tier": 2
+  },
+  {
+    "word": "elusive",
+    "tier": 3
+  },
+  {
+    "word": "embroil",
+    "tier": 4
+  },
+  {
+    "word": "embryonic",
+    "tier": 4
+  },
+  {
+    "word": "eminent",
+    "tier": 2
+  },
+  {
+    "word": "empathetic",
+    "tier": 3
+  },
+  {
+    "word": "empiricism",
+    "tier": 4
+  },
+  {
+    "word": "enamor",
+    "tier": 4
+  },
+  {
+    "word": "encumber",
+    "tier": 4
+  },
+  {
+    "word": "enjoin",
+    "tier": 4
+  },
+  {
+    "word": "enormity",
+    "tier": 4
+  },
+  {
+    "word": "entice",
+    "tier": 3
+  },
+  {
+    "word": "enumerate",
+    "tier": 4
+  },
+  {
+    "word": "epigram",
+    "tier": 4
+  },
+  {
+    "word": "epiphany",
+    "tier": 4
+  },
+  {
+    "word": "eponym",
+    "tier": 4
+  },
+  {
+    "word": "equivocal",
+    "tier": 1
+  },
+  {
+    "word": "err",
+    "tier": 4
+  },
+  {
+    "word": "errant",
+    "tier": 4
+  },
+  {
+    "word": "ersatz",
+    "tier": 4
+  },
+  {
+    "word": "espouse",
+    "tier": 2
+  },
+  {
+    "word": "ethereal",
+    "tier": 4
+  },
+  {
+    "word": "euphoria",
+    "tier": 3
+  },
+  {
+    "word": "evenhanded",
+    "tier": 3
+  },
+  {
+    "word": "exalt",
+    "tier": 3
+  },
+  {
+    "word": "exasperate",
+    "tier": 3
+  },
+  {
+    "word": "excruciating",
+    "tier": 3
+  },
+  {
+    "word": "execrate",
+    "tier": 4
+  },
+  {
+    "word": "exegesis",
+    "tier": 4
+  },
+  {
+    "word": "exemplar",
+    "tier": 3
+  },
+  {
+    "word": "exemplify",
+    "tier": 2
+  },
+  {
+    "word": "exiguous",
+    "tier": 4
+  },
+  {
+    "word": "expansive",
+    "tier": 3
+  },
+  {
+    "word": "expound",
+    "tier": 2
+  },
+  {
+    "word": "expunge",
+    "tier": 2
+  },
+  {
+    "word": "expurgate",
+    "tier": 4
+  },
+  {
+    "word": "extant",
+    "tier": 2
+  },
+  {
+    "word": "facile",
+    "tier": 1
+  },
+  {
+    "word": "factitious",
+    "tier": 4
+  },
+  {
+    "word": "fell",
+    "tier": 4
+  },
+  {
+    "word": "ferret",
+    "tier": 4
+  },
+  {
+    "word": "fete",
+    "tier": 4
+  },
+  {
+    "word": "finagle",
+    "tier": 4
+  },
+  {
+    "word": "firebrand",
+    "tier": 4
+  },
+  {
+    "word": "flag",
+    "tier": 3
+  },
+  {
+    "word": "fleece",
+    "tier": 4
+  },
+  {
+    "word": "flippant",
+    "tier": 3
+  },
+  {
+    "word": "flounder",
+    "tier": 3
+  },
+  {
+    "word": "flummox",
+    "tier": 4
+  },
+  {
+    "word": "flush",
+    "tier": 4
+  },
+  {
+    "word": "flux",
+    "tier": 3
+  },
+  {
+    "word": "foible",
+    "tier": 4
+  },
+  {
+    "word": "forlorn",
+    "tier": 4
+  },
+  {
+    "word": "forthcoming",
+    "tier": 3
+  },
+  {
+    "word": "forthright",
+    "tier": 1
+  },
+  {
+    "word": "frugal",
+    "tier": 1
+  },
+  {
+    "word": "frustrate",
+    "tier": 3
+  },
+  {
+    "word": "gall",
+    "tier": 4
+  },
+  {
+    "word": "gambit",
+    "tier": 3
+  },
+  {
+    "word": "genial",
+    "tier": 2
+  },
+  {
+    "word": "genteel",
+    "tier": 4
+  },
+  {
+    "word": "germane",
+    "tier": 1
+  },
+  {
+    "word": "gerrymander",
+    "tier": 4
+  },
+  {
+    "word": "glean",
+    "tier": 2
+  },
+  {
+    "word": "glut",
+    "tier": 4
+  },
+  {
+    "word": "gossamer",
+    "tier": 4
+  },
+  {
+    "word": "graft",
+    "tier": 4
+  },
+  {
+    "word": "grandiloquent",
+    "tier": 4
+  },
+  {
+    "word": "guffaw",
+    "tier": 4
+  },
+  {
+    "word": "guileless",
+    "tier": 3
+  },
+  {
+    "word": "gumption",
+    "tier": 4
+  },
+  {
+    "word": "hagiographic",
+    "tier": 4
+  },
+  {
+    "word": "hail",
+    "tier": 4
+  },
+  {
+    "word": "halcyon",
+    "tier": 4
+  },
+  {
+    "word": "hamstring",
+    "tier": 4
+  },
+  {
+    "word": "harried",
+    "tier": 4
+  },
+  {
+    "word": "hauteur",
+    "tier": 4
+  },
+  {
+    "word": "hector",
+    "tier": 4
+  },
+  {
+    "word": "hedge",
+    "tier": 3
+  },
+  {
+    "word": "hegemony",
+    "tier": 2
+  },
+  {
+    "word": "heretic",
+    "tier": 3
+  },
+  {
+    "word": "heyday",
+    "tier": 4
+  },
+  {
+    "word": "hoary",
+    "tier": 4
+  },
+  {
+    "word": "hobble",
+    "tier": 4
+  },
+  {
+    "word": "hoodwink",
+    "tier": 4
+  },
+  {
+    "word": "hound",
+    "tier": 4
+  },
+  {
+    "word": "hubris",
+    "tier": 2
+  },
+  {
+    "word": "iconoclast",
+    "tier": 3
+  },
+  {
+    "word": "idiosyncrasy",
+    "tier": 3
+  },
+  {
+    "word": "ignoble",
+    "tier": 4
+  },
+  {
+    "word": "ignominious",
+    "tier": 4
+  },
+  {
+    "word": "illicit",
+    "tier": 3
+  },
+  {
+    "word": "illustrious",
+    "tier": 3
+  },
+  {
+    "word": "imbibe",
+    "tier": 4
+  },
+  {
+    "word": "immaterial",
+    "tier": 4
+  },
+  {
+    "word": "impartial",
+    "tier": 1
+  },
+  {
+    "word": "impeccable",
+    "tier": 3
+  },
+  {
+    "word": "impecunious",
+    "tier": 4
+  },
+  {
+    "word": "impending",
+    "tier": 3
+  },
+  {
+    "word": "impermeable",
+    "tier": 4
+  },
+  {
+    "word": "impervious",
+    "tier": 3
+  },
+  {
+    "word": "implausible",
+    "tier": 1
+  },
+  {
+    "word": "implicate",
+    "tier": 2
+  },
+  {
+    "word": "imponderable",
+    "tier": 4
+  },
+  {
+    "word": "importune",
+    "tier": 4
+  },
+  {
+    "word": "impregnable",
+    "tier": 4
+  },
+  {
+    "word": "improvident",
+    "tier": 4
+  },
+  {
+    "word": "imprudent",
+    "tier": 3
+  },
+  {
+    "word": "impute",
+    "tier": 4
+  },
+  {
+    "word": "inadvertent",
+    "tier": 2
+  },
+  {
+    "word": "inanity",
+    "tier": 4
+  },
+  {
+    "word": "inarticulate",
+    "tier": 3
+  },
+  {
+    "word": "incense",
+    "tier": 3
+  },
+  {
+    "word": "incisive",
+    "tier": 1
+  },
+  {
+    "word": "inclement",
+    "tier": 4
+  },
+  {
+    "word": "incorrigible",
+    "tier": 4
+  },
+  {
+    "word": "incumbent",
+    "tier": 2
+  },
+  {
+    "word": "indict",
+    "tier": 3
+  },
+  {
+    "word": "indifference",
+    "tier": 2
+  },
+  {
+    "word": "indigenous",
+    "tier": 3
+  },
+  {
+    "word": "indigent",
+    "tier": 4
+  },
+  {
+    "word": "ineffable",
+    "tier": 4
+  },
+  {
+    "word": "inequity",
+    "tier": 3
+  },
+  {
+    "word": "inexorable",
+    "tier": 3
+  },
+  {
+    "word": "infelicitous",
+    "tier": 4
+  },
+  {
+    "word": "inflammable",
+    "tier": 4
+  },
+  {
+    "word": "ingenuity",
+    "tier": 3
+  },
+  {
+    "word": "ingratiate",
+    "tier": 3
+  },
+  {
+    "word": "inimitable",
+    "tier": 4
+  },
+  {
+    "word": "inkling",
+    "tier": 4
+  },
+  {
+    "word": "insidious",
+    "tier": 1
+  },
+  {
+    "word": "insolvent",
+    "tier": 4
+  },
+  {
+    "word": "insouciance",
+    "tier": 4
+  },
+  {
+    "word": "insufferable",
+    "tier": 4
+  },
+  {
+    "word": "internecine",
+    "tier": 4
+  },
+  {
+    "word": "intimation",
+    "tier": 4
+  },
+  {
+    "word": "inure",
+    "tier": 2
+  },
+  {
+    "word": "invective",
+    "tier": 2
+  },
+  {
+    "word": "inviolable",
+    "tier": 4
+  },
+  {
+    "word": "involved",
+    "tier": 4
+  },
+  {
+    "word": "irk",
+    "tier": 4
+  },
+  {
+    "word": "irrefutable",
+    "tier": 3
+  },
+  {
+    "word": "irrevocable",
+    "tier": 4
+  },
+  {
+    "word": "jargon",
+    "tier": 3
+  },
+  {
+    "word": "jaundice",
+    "tier": 4
+  },
+  {
+    "word": "jejune",
+    "tier": 4
+  },
+  {
+    "word": "jingoism",
+    "tier": 4
+  },
+  {
+    "word": "jocular",
+    "tier": 4
+  },
+  {
+    "word": "jovial",
+    "tier": 4
+  },
+  {
+    "word": "jubilant",
+    "tier": 3
+  },
+  {
+    "word": "juggernaut",
+    "tier": 4
+  },
+  {
+    "word": "junta",
+    "tier": 4
+  },
+  {
+    "word": "juxtapose",
+    "tier": 3
+  },
+  {
+    "word": "kowtow",
+    "tier": 4
+  },
+  {
+    "word": "laborious",
+    "tier": 4
+  },
+  {
+    "word": "lacerate",
+    "tier": 4
+  },
+  {
+    "word": "lachrymose",
+    "tier": 4
+  },
+  {
+    "word": "lambast",
+    "tier": 3
+  },
+  {
+    "word": "lascivious",
+    "tier": 4
+  },
+  {
+    "word": "leery",
+    "tier": 3
+  },
+  {
+    "word": "litany",
+    "tier": 2
+  },
+  {
+    "word": "loath",
+    "tier": 3
+  },
+  {
+    "word": "maintain",
+    "tier": 4
+  },
+  {
+    "word": "maladroit",
+    "tier": 4
+  },
+  {
+    "word": "malady",
+    "tier": 4
+  },
+  {
+    "word": "malapropism",
+    "tier": 4
+  },
+  {
+    "word": "malingerer",
+    "tier": 4
+  },
+  {
+    "word": "malodorous",
+    "tier": 4
+  },
+  {
+    "word": "martial",
+    "tier": 4
+  },
+  {
+    "word": "martinet",
+    "tier": 4
+  },
+  {
+    "word": "maudlin",
+    "tier": 4
+  },
+  {
+    "word": "maunder",
+    "tier": 4
+  },
+  {
+    "word": "maverick",
+    "tier": 2
+  },
+  {
+    "word": "maxim",
+    "tier": 3
+  },
+  {
+    "word": "meander",
+    "tier": 3
+  },
+  {
+    "word": "melancholy",
+    "tier": 3
+  },
+  {
+    "word": "melee",
+    "tier": 4
+  },
+  {
+    "word": "mellifluous",
+    "tier": 4
+  },
+  {
+    "word": "mendicant",
+    "tier": 4
+  },
+  {
+    "word": "mesmerize",
+    "tier": 4
+  },
+  {
+    "word": "meteoric",
+    "tier": 3
+  },
+  {
+    "word": "misanthrope",
+    "tier": 3
+  },
+  {
+    "word": "misattribute",
+    "tier": 4
+  },
+  {
+    "word": "misconstrue",
+    "tier": 3
+  },
+  {
+    "word": "miser",
+    "tier": 3
+  },
+  {
+    "word": "misogynist",
+    "tier": 3
+  },
+  {
+    "word": "modicum",
+    "tier": 3
+  },
+  {
+    "word": "moment",
+    "tier": 4
+  },
+  {
+    "word": "moot",
+    "tier": 2
+  },
+  {
+    "word": "moribund",
+    "tier": 3
+  },
+  {
+    "word": "morph",
+    "tier": 4
+  },
+  {
+    "word": "mulct",
+    "tier": 4
+  },
+  {
+    "word": "muted",
+    "tier": 3
+  },
+  {
+    "word": "myriad",
+    "tier": 2
+  },
+  {
+    "word": "negligible",
+    "tier": 2
+  },
+  {
+    "word": "noisome",
+    "tier": 4
+  },
+  {
+    "word": "nuance",
+    "tier": 1
+  },
+  {
+    "word": "objurgate",
+    "tier": 4
+  },
+  {
+    "word": "obliging",
+    "tier": 4
+  },
+  {
+    "word": "oblique",
+    "tier": 3
+  },
+  {
+    "word": "obtain",
+    "tier": 4
+  },
+  {
+    "word": "obtuse",
+    "tier": 3
+  },
+  {
+    "word": "opulence",
+    "tier": 3
+  },
+  {
+    "word": "ornate",
+    "tier": 3
+  },
+  {
+    "word": "ostracize",
+    "tier": 2
+  },
+  {
+    "word": "overweening",
+    "tier": 4
+  },
+  {
+    "word": "palatable",
+    "tier": 3
+  },
+  {
+    "word": "palaver",
+    "tier": 4
+  },
+  {
+    "word": "palimpsest",
+    "tier": 4
+  },
+  {
+    "word": "panegyric",
+    "tier": 4
+  },
+  {
+    "word": "pariah",
+    "tier": 3
+  },
+  {
+    "word": "parvenu",
+    "tier": 4
+  },
+  {
+    "word": "pastoral",
+    "tier": 3
+  },
+  {
+    "word": "paucity",
+    "tier": 1
+  },
+  {
+    "word": "pecuniary",
+    "tier": 4
+  },
+  {
+    "word": "peevish",
+    "tier": 3
+  },
+  {
+    "word": "pejorative",
+    "tier": 3
+  },
+  {
+    "word": "percipient",
+    "tier": 4
+  },
+  {
+    "word": "peremptory",
+    "tier": 4
+  },
+  {
+    "word": "peripatetic",
+    "tier": 4
+  },
+  {
+    "word": "perquisite",
+    "tier": 4
+  },
+  {
+    "word": "perturb",
+    "tier": 3
+  },
+  {
+    "word": "peruse",
+    "tier": 3
+  },
+  {
+    "word": "phantasmagorical",
+    "tier": 4
+  },
+  {
+    "word": "picayune",
+    "tier": 4
+  },
+  {
+    "word": "pillory",
+    "tier": 4
+  },
+  {
+    "word": "pine",
+    "tier": 4
+  },
+  {
+    "word": "pinnacle",
+    "tier": 3
+  },
+  {
+    "word": "pith",
+    "tier": 4
+  },
+  {
+    "word": "pittance",
+    "tier": 4
+  },
+  {
+    "word": "polemic",
+    "tier": 3
+  },
+  {
+    "word": "Pollyannaish",
+    "tier": 4
+  },
+  {
+    "word": "pontificate",
+    "tier": 3
+  },
+  {
+    "word": "portentous",
+    "tier": 3
+  },
+  {
+    "word": "posit",
+    "tier": 3
+  },
+  {
+    "word": "powwow",
+    "tier": 4
+  },
+  {
+    "word": "pragmatic",
+    "tier": 1
+  },
+  {
+    "word": "precedent",
+    "tier": 3
+  },
+  {
+    "word": "prescience",
+    "tier": 3
+  },
+  {
+    "word": "presentiment",
+    "tier": 4
+  },
+  {
+    "word": "presumption",
+    "tier": 3
+  },
+  {
+    "word": "prevail",
+    "tier": 3
+  },
+  {
+    "word": "primacy",
+    "tier": 3
+  },
+  {
+    "word": "profusion",
+    "tier": 3
+  },
+  {
+    "word": "prognostication",
+    "tier": 4
+  },
+  {
+    "word": "prolific",
+    "tier": 2
+  },
+  {
+    "word": "prolixity",
+    "tier": 4
+  },
+  {
+    "word": "promulgate",
+    "tier": 2
+  },
+  {
+    "word": "propitiate",
+    "tier": 4
+  },
+  {
+    "word": "proponent",
+    "tier": 2
+  },
+  {
+    "word": "proscribe",
+    "tier": 3
+  },
+  {
+    "word": "proselytize",
+    "tier": 4
+  },
+  {
+    "word": "protean",
+    "tier": 3
+  },
+  {
+    "word": "provident",
+    "tier": 4
+  },
+  {
+    "word": "provisional",
+    "tier": 3
+  },
+  {
+    "word": "puissant",
+    "tier": 4
+  },
+  {
+    "word": "pundit",
+    "tier": 3
+  },
+  {
+    "word": "pyrrhic",
+    "tier": 4
+  },
+  {
+    "word": "quail",
+    "tier": 4
+  },
+  {
+    "word": "qualify",
+    "tier": 1
+  },
+  {
+    "word": "querulous",
+    "tier": 3
+  },
+  {
+    "word": "quip",
+    "tier": 4
+  },
+  {
+    "word": "quisling",
+    "tier": 4
+  },
+  {
+    "word": "quotidian",
+    "tier": 4
+  },
+  {
+    "word": "raconteur",
+    "tier": 4
+  },
+  {
+    "word": "raffish",
+    "tier": 4
+  },
+  {
+    "word": "raft",
+    "tier": 4
+  },
+  {
+    "word": "raillery",
+    "tier": 4
+  },
+  {
+    "word": "rakish",
+    "tier": 4
+  },
+  {
+    "word": "rankle",
+    "tier": 4
+  },
+  {
+    "word": "rapprochement",
+    "tier": 4
+  },
+  {
+    "word": "rarefied",
+    "tier": 4
+  },
+  {
+    "word": "rash",
+    "tier": 3
+  },
+  {
+    "word": "ravenous",
+    "tier": 4
+  },
+  {
+    "word": "rebuke",
+    "tier": 2
+  },
+  {
+    "word": "recapitulation",
+    "tier": 4
+  },
+  {
+    "word": "recrimination",
+    "tier": 4
+  },
+  {
+    "word": "recrudesce",
+    "tier": 4
+  },
+  {
+    "word": "redress",
+    "tier": 2
+  },
+  {
+    "word": "refractory",
+    "tier": 4
+  },
+  {
+    "word": "remiss",
+    "tier": 4
+  },
+  {
+    "word": "remonstrate",
+    "tier": 4
+  },
+  {
+    "word": "replete",
+    "tier": 4
+  },
+  {
+    "word": "reprisal",
+    "tier": 4
+  },
+  {
+    "word": "rescind",
+    "tier": 2
+  },
+  {
+    "word": "reservation",
+    "tier": 3
+  },
+  {
+    "word": "resignation",
+    "tier": 3
+  },
+  {
+    "word": "resolve",
+    "tier": 3
+  },
+  {
+    "word": "respite",
+    "tier": 3
+  },
+  {
+    "word": "resurgent",
+    "tier": 3
+  },
+  {
+    "word": "retract",
+    "tier": 3
+  },
+  {
+    "word": "reverent",
+    "tier": 3
+  },
+  {
+    "word": "ribald",
+    "tier": 4
+  },
+  {
+    "word": "rile",
+    "tier": 4
+  },
+  {
+    "word": "row",
+    "tier": 4
+  },
+  {
+    "word": "rustic",
+    "tier": 3
+  },
+  {
+    "word": "sangfroid",
+    "tier": 4
+  },
+  {
+    "word": "sardonic",
+    "tier": 1
+  },
+  {
+    "word": "sartorial",
+    "tier": 4
+  },
+  {
+    "word": "saturnine",
+    "tier": 4
+  },
+  {
+    "word": "savvy",
+    "tier": 3
+  },
+  {
+    "word": "schadenfreude",
+    "tier": 4
+  },
+  {
+    "word": "screed",
+    "tier": 4
+  },
+  {
+    "word": "self-effacing",
+    "tier": 3
+  },
+  {
+    "word": "semblance",
+    "tier": 3
+  },
+  {
+    "word": "sententious",
+    "tier": 4
+  },
+  {
+    "word": "serendipity",
+    "tier": 3
+  },
+  {
+    "word": "simulacrum",
+    "tier": 4
+  },
+  {
+    "word": "slapdash",
+    "tier": 4
+  },
+  {
+    "word": "smattering",
+    "tier": 4
+  },
+  {
+    "word": "smug",
+    "tier": 3
+  },
+  {
+    "word": "snide",
+    "tier": 4
+  },
+  {
+    "word": "snub",
+    "tier": 3
+  },
+  {
+    "word": "solecism",
+    "tier": 4
+  },
+  {
+    "word": "solicitous",
+    "tier": 4
+  },
+  {
+    "word": "solicitude",
+    "tier": 4
+  },
+  {
+    "word": "splenetic",
+    "tier": 4
+  },
+  {
+    "word": "squelch",
+    "tier": 4
+  },
+  {
+    "word": "staid",
+    "tier": 2
+  },
+  {
+    "word": "start",
+    "tier": 4
+  },
+  {
+    "word": "staunch",
+    "tier": 3
+  },
+  {
+    "word": "stem",
+    "tier": 3
+  },
+  {
+    "word": "stipend",
+    "tier": 4
+  },
+  {
+    "word": "stultify",
+    "tier": 4
+  },
+  {
+    "word": "stymie",
+    "tier": 1
+  },
+  {
+    "word": "subterfuge",
+    "tier": 3
+  },
+  {
+    "word": "subversive",
+    "tier": 3
+  },
+  {
+    "word": "sullen",
+    "tier": 3
+  },
+  {
+    "word": "summit",
+    "tier": 3
+  },
+  {
+    "word": "supercilious",
+    "tier": 2
+  },
+  {
+    "word": "surly",
+    "tier": 3
+  },
+  {
+    "word": "sybarite",
+    "tier": 4
+  },
+  {
+    "word": "sycophant",
+    "tier": 3
+  },
+  {
+    "word": "tawdry",
+    "tier": 3
+  },
+  {
+    "word": "taxing",
+    "tier": 3
+  },
+  {
+    "word": "telling",
+    "tier": 3
+  },
+  {
+    "word": "telltale",
+    "tier": 3
+  },
+  {
+    "word": "temperance",
+    "tier": 3
+  },
+  {
+    "word": "tenacious",
+    "tier": 1
+  },
+  {
+    "word": "tender",
+    "tier": 3
+  },
+  {
+    "word": "thoroughgoing",
+    "tier": 4
+  },
+  {
+    "word": "thrifty",
+    "tier": 3
+  },
+  {
+    "word": "thwart",
+    "tier": 1
+  },
+  {
+    "word": "transmute",
+    "tier": 4
+  },
+  {
+    "word": "travail",
+    "tier": 4
+  },
+  {
+    "word": "travesty",
+    "tier": 2
+  },
+  {
+    "word": "treacherous",
+    "tier": 3
+  },
+  {
+    "word": "tribulation",
+    "tier": 4
+  },
+  {
+    "word": "trite",
+    "tier": 1
+  },
+  {
+    "word": "truculence",
+    "tier": 4
+  },
+  {
+    "word": "truncate",
+    "tier": 3
+  },
+  {
+    "word": "tumult",
+    "tier": 3
+  },
+  {
+    "word": "tyro",
+    "tier": 4
+  },
+  {
+    "word": "unassailable",
+    "tier": 3
+  },
+  {
+    "word": "uncanny",
+    "tier": 3
+  },
+  {
+    "word": "uncompromising",
+    "tier": 3
+  },
+  {
+    "word": "unconscionable",
+    "tier": 4
+  },
+  {
+    "word": "underwrite",
+    "tier": 4
+  },
+  {
+    "word": "unequivocal",
+    "tier": 2
+  },
+  {
+    "word": "unflappable",
+    "tier": 3
+  },
+  {
+    "word": "unforthcoming",
+    "tier": 3
+  },
+  {
+    "word": "unimpeachable",
+    "tier": 3
+  },
+  {
+    "word": "unnerve",
+    "tier": 3
+  },
+  {
+    "word": "unprepossessing",
+    "tier": 4
+  },
+  {
+    "word": "unpropitious",
+    "tier": 4
+  },
+  {
+    "word": "unruly",
+    "tier": 3
+  },
+  {
+    "word": "unstinting",
+    "tier": 4
+  },
+  {
+    "word": "untenable",
+    "tier": 1
+  },
+  {
+    "word": "untoward",
+    "tier": 4
+  },
+  {
+    "word": "untrammeled",
+    "tier": 4
+  },
+  {
+    "word": "unviable",
+    "tier": 4
+  },
+  {
+    "word": "variance",
+    "tier": 3
+  },
+  {
+    "word": "vaunted",
+    "tier": 3
+  },
+  {
+    "word": "vehement",
+    "tier": 2
+  },
+  {
+    "word": "venality",
+    "tier": 4
+  },
+  {
+    "word": "veneer",
+    "tier": 2
+  },
+  {
+    "word": "venial",
+    "tier": 4
+  },
+  {
+    "word": "vicarious",
+    "tier": 2
+  },
+  {
+    "word": "vicissitude",
+    "tier": 4
+  },
+  {
+    "word": "vie",
+    "tier": 4
+  },
+  {
+    "word": "vilify",
+    "tier": 1
+  },
+  {
+    "word": "vindicate",
+    "tier": 1
+  },
+  {
+    "word": "vindictive",
+    "tier": 2
+  },
+  {
+    "word": "virago",
+    "tier": 4
+  },
+  {
+    "word": "vitriol",
+    "tier": 3
+  },
+  {
+    "word": "vitriolic",
+    "tier": 3
+  },
+  {
+    "word": "vituperate",
+    "tier": 4
+  },
+  {
+    "word": "voracious",
+    "tier": 3
+  },
+  {
+    "word": "wanting",
+    "tier": 4
+  },
+  {
+    "word": "wanton",
+    "tier": 2
+  },
+  {
+    "word": "wax",
+    "tier": 4
+  },
+  {
+    "word": "winsome",
+    "tier": 4
+  },
+  {
+    "word": "zeitgeist",
+    "tier": 4
+  },
+  {
+    "word": "abase",
+    "tier": 4
+  },
+  {
+    "word": "abdicate",
+    "tier": 3
+  },
+  {
+    "word": "abrasive",
+    "tier": 3
+  },
+  {
+    "word": "abridge",
+    "tier": 4
+  },
+  {
+    "word": "abscission",
+    "tier": 4
+  },
+  {
+    "word": "abyss",
+    "tier": 3
+  },
+  {
+    "word": "accede",
+    "tier": 4
+  },
+  {
+    "word": "accretion",
+    "tier": 4
+  },
+  {
+    "word": "acidulous",
+    "tier": 4
+  },
+  {
+    "word": "activism",
+    "tier": 3
+  },
+  {
+    "word": "adhere",
+    "tier": 3
+  },
+  {
+    "word": "adumbrate",
+    "tier": 4
+  },
+  {
+    "word": "aerie",
+    "tier": 4
+  },
+  {
+    "word": "aggregate",
+    "tier": 3
+  },
+  {
+    "word": "albeit",
+    "tier": 3
+  },
+  {
+    "word": "amortize",
+    "tier": 4
+  },
+  {
+    "word": "analgesia",
+    "tier": 4
+  },
+  {
+    "word": "anarchy",
+    "tier": 3
+  },
+  {
+    "word": "annul",
+    "tier": 3
+  },
+  {
+    "word": "apostle",
+    "tier": 3
+  },
+  {
+    "word": "apposite",
+    "tier": 2
+  },
+  {
+    "word": "arbiter",
+    "tier": 3
+  },
+  {
+    "word": "artifact",
+    "tier": 3
+  },
+  {
+    "word": "aseptic",
+    "tier": 3
+  },
+  {
+    "word": "assiduous",
+    "tier": 2
+  },
+  {
+    "word": "attuned",
+    "tier": 3
+  },
+  {
+    "word": "augury",
+    "tier": 4
+  },
+  {
+    "word": "autonomous",
+    "tier": 3
+  },
+  {
+    "word": "axiom",
+    "tier": 3
+  },
+  {
+    "word": "balloon",
+    "tier": 3
+  },
+  {
+    "word": "bane",
+    "tier": 3
+  },
+  {
+    "word": "bay",
+    "tier": 4
+  },
+  {
+    "word": "bent",
+    "tier": 4
+  },
+  {
+    "word": "bevy",
+    "tier": 3
+  },
+  {
+    "word": "bifurcate",
+    "tier": 4
+  },
+  {
+    "word": "bilk",
+    "tier": 4
+  },
+  {
+    "word": "blight",
+    "tier": 3
+  },
+  {
+    "word": "bonhomie",
+    "tier": 4
+  },
+  {
+    "word": "boor",
+    "tier": 4
+  },
+  {
+    "word": "brandish",
+    "tier": 4
+  },
+  {
+    "word": "buffer",
+    "tier": 4
+  },
+  {
+    "word": "bureaucracy",
+    "tier": 3
+  },
+  {
+    "word": "bygone",
+    "tier": 4
+  },
+  {
+    "word": "cacophony",
+    "tier": 3
+  },
+  {
+    "word": "canonical",
+    "tier": 3
+  },
+  {
+    "word": "cartography",
+    "tier": 4
+  },
+  {
+    "word": "chronological",
+    "tier": 3
+  },
+  {
+    "word": "clamber",
+    "tier": 4
+  },
+  {
+    "word": "clamor",
+    "tier": 3
+  },
+  {
+    "word": "clinch",
+    "tier": 4
+  },
+  {
+    "word": "cloying",
+    "tier": 3
+  },
+  {
+    "word": "coagulate",
+    "tier": 4
+  },
+  {
+    "word": "coda",
+    "tier": 4
+  },
+  {
+    "word": "coffer",
+    "tier": 4
+  },
+  {
+    "word": "compendium",
+    "tier": 4
+  },
+  {
+    "word": "compliant",
+    "tier": 2
+  },
+  {
+    "word": "concur",
+    "tier": 3
+  },
+  {
+    "word": "confer",
+    "tier": 3
+  },
+  {
+    "word": "connote",
+    "tier": 3
+  },
+  {
+    "word": "console",
+    "tier": 4
+  },
+  {
+    "word": "consolidate",
+    "tier": 3
+  },
+  {
+    "word": "constrict",
+    "tier": 4
+  },
+  {
+    "word": "contextualize",
+    "tier": 4
+  },
+  {
+    "word": "contrary",
+    "tier": 3
+  },
+  {
+    "word": "contumacious",
+    "tier": 4
+  },
+  {
+    "word": "converge",
+    "tier": 3
+  },
+  {
+    "word": "conversant",
+    "tier": 3
+  },
+  {
+    "word": "conversely",
+    "tier": 3
+  },
+  {
+    "word": "convoke",
+    "tier": 4
+  },
+  {
+    "word": "cosset",
+    "tier": 4
+  },
+  {
+    "word": "coterie",
+    "tier": 4
+  },
+  {
+    "word": "counterintuitive",
+    "tier": 3
+  },
+  {
+    "word": "counterpoint",
+    "tier": 3
+  },
+  {
+    "word": "counterproductive",
+    "tier": 3
+  },
+  {
+    "word": "crafty",
+    "tier": 3
+  },
+  {
+    "word": "credibility",
+    "tier": 3
+  },
+  {
+    "word": "credulous",
+    "tier": 3
+  },
+  {
+    "word": "cynical",
+    "tier": 3
+  },
+  {
+    "word": "daunt",
+    "tier": 3
+  },
+  {
+    "word": "declaim",
+    "tier": 4
+  },
+  {
+    "word": "declivity",
+    "tier": 4
+  },
+  {
+    "word": "deem",
+    "tier": 3
+  },
+  {
+    "word": "deface",
+    "tier": 4
+  },
+  {
+    "word": "default",
+    "tier": 4
+  },
+  {
+    "word": "delimit",
+    "tier": 4
+  },
+  {
+    "word": "demagogue",
+    "tier": 3
+  },
+  {
+    "word": "detached",
+    "tier": 3
+  },
+  {
+    "word": "deterrent",
+    "tier": 3
+  },
+  {
+    "word": "diaphanous",
+    "tier": 4
+  },
+  {
+    "word": "dictum",
+    "tier": 4
+  },
+  {
+    "word": "digress",
+    "tier": 3
+  },
+  {
+    "word": "dilate",
+    "tier": 4
+  },
+  {
+    "word": "din",
+    "tier": 4
+  },
+  {
+    "word": "discerning",
+    "tier": 3
+  },
+  {
+    "word": "discordant",
+    "tier": 3
+  },
+  {
+    "word": "discredit",
+    "tier": 3
+  },
+  {
+    "word": "discriminating",
+    "tier": 3
+  },
+  {
+    "word": "disjointed",
+    "tier": 3
+  },
+  {
+    "word": "dismiss",
+    "tier": 3
+  },
+  {
+    "word": "disparage",
+    "tier": 2
+  },
+  {
+    "word": "disposition",
+    "tier": 3
+  },
+  {
+    "word": "disquieting",
+    "tier": 3
+  },
+  {
+    "word": "dissonance",
+    "tier": 3
+  },
+  {
+    "word": "distaff",
+    "tier": 4
+  },
+  {
+    "word": "dither",
+    "tier": 4
+  },
+  {
+    "word": "diurnal",
+    "tier": 4
+  },
+  {
+    "word": "diverge",
+    "tier": 3
+  },
+  {
+    "word": "divest",
+    "tier": 3
+  },
+  {
+    "word": "divine",
+    "tier": 4
+  },
+  {
+    "word": "document",
+    "tier": 4
+  },
+  {
+    "word": "doff",
+    "tier": 4
+  },
+  {
+    "word": "dogma",
+    "tier": 3
+  },
+  {
+    "word": "dormant",
+    "tier": 3
+  },
+  {
+    "word": "dyspeptic",
+    "tier": 4
+  },
+  {
+    "word": "e.g.",
+    "tier": 4
+  },
+  {
+    "word": "efficacy",
+    "tier": 3
+  },
+  {
+    "word": "effigy",
+    "tier": 4
+  },
+  {
+    "word": "egalitarian",
+    "tier": 3
+  },
+  {
+    "word": "egress",
+    "tier": 4
+  },
+  {
+    "word": "elegy",
+    "tier": 4
+  },
+  {
+    "word": "elevate",
+    "tier": 3
+  },
+  {
+    "word": "emaciated",
+    "tier": 4
+  },
+  {
+    "word": "encomium",
+    "tier": 4
+  },
+  {
+    "word": "enhance",
+    "tier": 3
+  },
+  {
+    "word": "enigma",
+    "tier": 3
+  },
+  {
+    "word": "entitlement",
+    "tier": 3
+  },
+  {
+    "word": "epicure",
+    "tier": 4
+  },
+  {
+    "word": "erroneous",
+    "tier": 3
+  },
+  {
+    "word": "erstwhile",
+    "tier": 3
+  },
+  {
+    "word": "ethos",
+    "tier": 3
+  },
+  {
+    "word": "eulogy",
+    "tier": 3
+  },
+  {
+    "word": "euphony",
+    "tier": 4
+  },
+  {
+    "word": "explicit",
+    "tier": 1
+  },
+  {
+    "word": "exponent",
+    "tier": 3
+  },
+  {
+    "word": "extemporaneous",
+    "tier": 4
+  },
+  {
+    "word": "facilitate",
+    "tier": 1
+  },
+  {
+    "word": "faction",
+    "tier": 3
+  },
+  {
+    "word": "fanatical",
+    "tier": 3
+  },
+  {
+    "word": "fathom",
+    "tier": 3
+  },
+  {
+    "word": "fatuous",
+    "tier": 4
+  },
+  {
+    "word": "fetid",
+    "tier": 4
+  },
+  {
+    "word": "fidelity",
+    "tier": 3
+  },
+  {
+    "word": "finesse",
+    "tier": 3
+  },
+  {
+    "word": "fleeting",
+    "tier": 1
+  },
+  {
+    "word": "fluke",
+    "tier": 4
+  },
+  {
+    "word": "forage",
+    "tier": 4
+  },
+  {
+    "word": "ford",
+    "tier": 4
+  },
+  {
+    "word": "foreshadow",
+    "tier": 3
+  },
+  {
+    "word": "forfeit",
+    "tier": 3
+  },
+  {
+    "word": "fortify",
+    "tier": 3
+  },
+  {
+    "word": "fracas",
+    "tier": 4
+  },
+  {
+    "word": "fulminate",
+    "tier": 4
+  },
+  {
+    "word": "gambol",
+    "tier": 4
+  },
+  {
+    "word": "garner",
+    "tier": 3
+  },
+  {
+    "word": "gestation",
+    "tier": 4
+  },
+  {
+    "word": "gist",
+    "tier": 3
+  },
+  {
+    "word": "glacial",
+    "tier": 3
+  },
+  {
+    "word": "glower",
+    "tier": 4
+  },
+  {
+    "word": "goosebumps",
+    "tier": 4
+  },
+  {
+    "word": "gouge",
+    "tier": 4
+  },
+  {
+    "word": "gradation",
+    "tier": 4
+  },
+  {
+    "word": "grandstand",
+    "tier": 4
+  },
+  {
+    "word": "grating",
+    "tier": 3
+  },
+  {
+    "word": "grievous",
+    "tier": 3
+  },
+  {
+    "word": "grouse",
+    "tier": 4
+  },
+  {
+    "word": "guile",
+    "tier": 3
+  },
+  {
+    "word": "hallmark",
+    "tier": 3
+  },
+  {
+    "word": "handwringing",
+    "tier": 4
+  },
+  {
+    "word": "hardy",
+    "tier": 3
+  },
+  {
+    "word": "harrow",
+    "tier": 4
+  },
+  {
+    "word": "haven",
+    "tier": 3
+  },
+  {
+    "word": "hearken",
+    "tier": 4
+  },
+  {
+    "word": "hedonist",
+    "tier": 3
+  },
+  {
+    "word": "hermetic",
+    "tier": 4
+  },
+  {
+    "word": "hew",
+    "tier": 4
+  },
+  {
+    "word": "hierarchy",
+    "tier": 3
+  },
+  {
+    "word": "homage",
+    "tier": 3
+  },
+  {
+    "word": "hotly",
+    "tier": 4
+  },
+  {
+    "word": "husband",
+    "tier": 4
+  },
+  {
+    "word": "idolatry",
+    "tier": 4
+  },
+  {
+    "word": "idyllic",
+    "tier": 3
+  },
+  {
+    "word": "illiberality",
+    "tier": 4
+  },
+  {
+    "word": "imbue",
+    "tier": 3
+  },
+  {
+    "word": "impasse",
+    "tier": 3
+  },
+  {
+    "word": "impassive",
+    "tier": 1
+  },
+  {
+    "word": "impious",
+    "tier": 4
+  },
+  {
+    "word": "implication",
+    "tier": 3
+  },
+  {
+    "word": "implode",
+    "tier": 4
+  },
+  {
+    "word": "imprecation",
+    "tier": 4
+  },
+  {
+    "word": "inasmuch as",
+    "tier": 4
+  },
+  {
+    "word": "incarnadine",
+    "tier": 4
+  },
+  {
+    "word": "incentive",
+    "tier": 3
+  },
+  {
+    "word": "incipient",
+    "tier": 3
+  },
+  {
+    "word": "inconsequential",
+    "tier": 3
+  },
+  {
+    "word": "inconstancy",
+    "tier": 4
+  },
+  {
+    "word": "incorporate",
+    "tier": 3
+  },
+  {
+    "word": "inculcate",
+    "tier": 4
+  },
+  {
+    "word": "indeterminate",
+    "tier": 3
+  },
+  {
+    "word": "indifferent",
+    "tier": 1
+  },
+  {
+    "word": "inert",
+    "tier": 3
+  },
+  {
+    "word": "infallible",
+    "tier": 3
+  },
+  {
+    "word": "ingrate",
+    "tier": 4
+  },
+  {
+    "word": "inherent",
+    "tier": 1
+  },
+  {
+    "word": "iniquity",
+    "tier": 4
+  },
+  {
+    "word": "inordinate",
+    "tier": 3
+  },
+  {
+    "word": "inquest",
+    "tier": 4
+  },
+  {
+    "word": "insensible",
+    "tier": 4
+  },
+  {
+    "word": "insinuate",
+    "tier": 3
+  },
+  {
+    "word": "insurrection",
+    "tier": 4
+  },
+  {
+    "word": "intelligible",
+    "tier": 3
+  },
+  {
+    "word": "inter",
+    "tier": 4
+  },
+  {
+    "word": "interplay",
+    "tier": 3
+  },
+  {
+    "word": "interregnum",
+    "tier": 4
+  },
+  {
+    "word": "intractable",
+    "tier": 3
+  },
+  {
+    "word": "investiture",
+    "tier": 4
+  },
+  {
+    "word": "itinerary",
+    "tier": 4
+  },
+  {
+    "word": "juncture",
+    "tier": 4
+  },
+  {
+    "word": "keen",
+    "tier": 3
+  },
+  {
+    "word": "kindle",
+    "tier": 3
+  },
+  {
+    "word": "kinetic",
+    "tier": 4
+  },
+  {
+    "word": "knell",
+    "tier": 4
+  },
+  {
+    "word": "kudos",
+    "tier": 3
+  },
+  {
+    "word": "lackluster",
+    "tier": 3
+  },
+  {
+    "word": "landmark",
+    "tier": 3
+  },
+  {
+    "word": "larceny",
+    "tier": 4
+  },
+  {
+    "word": "lassitude",
+    "tier": 3
+  },
+  {
+    "word": "latent",
+    "tier": 1
+  },
+  {
+    "word": "layperson",
+    "tier": 4
+  },
+  {
+    "word": "legerdemain",
+    "tier": 4
+  },
+  {
+    "word": "levy",
+    "tier": 3
+  },
+  {
+    "word": "liberal",
+    "tier": 3
+  },
+  {
+    "word": "licentious",
+    "tier": 4
+  },
+  {
+    "word": "likewise",
+    "tier": 3
+  },
+  {
+    "word": "lissom",
+    "tier": 4
+  },
+  {
+    "word": "listless",
+    "tier": 3
+  },
+  {
+    "word": "livid",
+    "tier": 3
+  },
+  {
+    "word": "log",
+    "tier": 4
+  },
+  {
+    "word": "lumber",
+    "tier": 4
+  },
+  {
+    "word": "luminous",
+    "tier": 3
+  },
+  {
+    "word": "lurid",
+    "tier": 3
+  },
+  {
+    "word": "machination",
+    "tier": 3
+  },
+  {
+    "word": "maelstrom",
+    "tier": 4
+  },
+  {
+    "word": "magnate",
+    "tier": 4
+  },
+  {
+    "word": "makeshift",
+    "tier": 4
+  },
+  {
+    "word": "malediction",
+    "tier": 4
+  },
+  {
+    "word": "mannered",
+    "tier": 4
+  },
+  {
+    "word": "mar",
+    "tier": 3
+  },
+  {
+    "word": "mendacious",
+    "tier": 3
+  },
+  {
+    "word": "meretricious",
+    "tier": 4
+  },
+  {
+    "word": "metamorphosis",
+    "tier": 3
+  },
+  {
+    "word": "metaphysical",
+    "tier": 4
+  },
+  {
+    "word": "milieu",
+    "tier": 3
+  },
+  {
+    "word": "militate",
+    "tier": 4
+  },
+  {
+    "word": "mired",
+    "tier": 3
+  },
+  {
+    "word": "mirth",
+    "tier": 4
+  },
+  {
+    "word": "missive",
+    "tier": 4
+  },
+  {
+    "word": "molt",
+    "tier": 4
+  },
+  {
+    "word": "monastic",
+    "tier": 4
+  },
+  {
+    "word": "monotony",
+    "tier": 3
+  },
+  {
+    "word": "moreover",
+    "tier": 3
+  },
+  {
+    "word": "mores",
+    "tier": 4
+  },
+  {
+    "word": "multifarious",
+    "tier": 4
+  },
+  {
+    "word": "negate",
+    "tier": 3
+  },
+  {
+    "word": "neologism",
+    "tier": 3
+  },
+  {
+    "word": "net",
+    "tier": 4
+  },
+  {
+    "word": "nettle",
+    "tier": 4
+  },
+  {
+    "word": "nontrivial",
+    "tier": 4
+  },
+  {
+    "word": "normative",
+    "tier": 3
+  },
+  {
+    "word": "notoriety",
+    "tier": 3
+  },
+  {
+    "word": "novel",
+    "tier": 1
+  },
+  {
+    "word": "objective",
+    "tier": 2
+  },
+  {
+    "word": "occult",
+    "tier": 4
+  },
+  {
+    "word": "offhand",
+    "tier": 4
+  },
+  {
+    "word": "offset",
+    "tier": 3
+  },
+  {
+    "word": "opine",
+    "tier": 4
+  },
+  {
+    "word": "optimal",
+    "tier": 3
+  },
+  {
+    "word": "optimum",
+    "tier": 4
+  },
+  {
+    "word": "orotund",
+    "tier": 4
+  },
+  {
+    "word": "orthodox",
+    "tier": 1
+  },
+  {
+    "word": "oscillate",
+    "tier": 3
+  },
+  {
+    "word": "overshadow",
+    "tier": 3
+  },
+  {
+    "word": "overwrought",
+    "tier": 3
+  },
+  {
+    "word": "palatial",
+    "tier": 4
+  },
+  {
+    "word": "palliate",
+    "tier": 2
+  },
+  {
+    "word": "pallid",
+    "tier": 3
+  },
+  {
+    "word": "panoply",
+    "tier": 4
+  },
+  {
+    "word": "paradigm",
+    "tier": 3
+  },
+  {
+    "word": "paradox",
+    "tier": 2
+  },
+  {
+    "word": "pare",
+    "tier": 4
+  },
+  {
+    "word": "parley",
+    "tier": 4
+  },
+  {
+    "word": "parry",
+    "tier": 4
+  },
+  {
+    "word": "partisan",
+    "tier": 3
+  },
+  {
+    "word": "pathogenic",
+    "tier": 4
+  },
+  {
+    "word": "pathological",
+    "tier": 3
+  },
+  {
+    "word": "patronizing",
+    "tier": 3
+  },
+  {
+    "word": "pedant",
+    "tier": 3
+  },
+  {
+    "word": "peddle",
+    "tier": 4
+  },
+  {
+    "word": "penitent",
+    "tier": 3
+  },
+  {
+    "word": "penumbra",
+    "tier": 4
+  },
+  {
+    "word": "penury",
+    "tier": 4
+  },
+  {
+    "word": "peregrinate",
+    "tier": 4
+  },
+  {
+    "word": "perfidious",
+    "tier": 3
+  },
+  {
+    "word": "permeate",
+    "tier": 2
+  },
+  {
+    "word": "phalanx",
+    "tier": 4
+  },
+  {
+    "word": "philanthropy",
+    "tier": 3
+  },
+  {
+    "word": "phony",
+    "tier": 4
+  },
+  {
+    "word": "plausible",
+    "tier": 1
+  },
+  {
+    "word": "plebeian",
+    "tier": 4
+  },
+  {
+    "word": "plethora",
+    "tier": 3
+  },
+  {
+    "word": "plummet",
+    "tier": 3
+  },
+  {
+    "word": "plutocracy",
+    "tier": 4
+  },
+  {
+    "word": "politic",
+    "tier": 4
+  },
+  {
+    "word": "polyglot",
+    "tier": 4
+  },
+  {
+    "word": "posthumous",
+    "tier": 4
+  },
+  {
+    "word": "potentate",
+    "tier": 4
+  },
+  {
+    "word": "prattle",
+    "tier": 4
+  },
+  {
+    "word": "pre-empt",
+    "tier": 4
+  },
+  {
+    "word": "preamble",
+    "tier": 4
+  },
+  {
+    "word": "precis",
+    "tier": 4
+  },
+  {
+    "word": "precursor",
+    "tier": 2
+  },
+  {
+    "word": "predispose",
+    "tier": 3
+  },
+  {
+    "word": "presumptive",
+    "tier": 4
+  },
+  {
+    "word": "preternatural",
+    "tier": 4
+  },
+  {
+    "word": "principled",
+    "tier": 3
+  },
+  {
+    "word": "prohibitive",
+    "tier": 3
+  },
+  {
+    "word": "prologue",
+    "tier": 4
+  },
+  {
+    "word": "pronounced",
+    "tier": 3
+  },
+  {
+    "word": "prospective",
+    "tier": 3
+  },
+  {
+    "word": "pugilism",
+    "tier": 4
+  },
+  {
+    "word": "puissance",
+    "tier": 4
+  },
+  {
+    "word": "pulchritude",
+    "tier": 4
+  },
+  {
+    "word": "pungent",
+    "tier": 4
+  },
+  {
+    "word": "pusillanimous",
+    "tier": 4
+  },
+  {
+    "word": "qualified",
+    "tier": 2
+  },
+  {
+    "word": "rank",
+    "tier": 4
+  },
+  {
+    "word": "reactant",
+    "tier": 4
+  },
+  {
+    "word": "reap",
+    "tier": 4
+  },
+  {
+    "word": "recalcitrant",
+    "tier": 3
+  },
+  {
+    "word": "recapitulate",
+    "tier": 4
+  },
+  {
+    "word": "redound",
+    "tier": 4
+  },
+  {
+    "word": "refulgent",
+    "tier": 4
+  },
+  {
+    "word": "rejoinder",
+    "tier": 4
+  },
+  {
+    "word": "rend",
+    "tier": 4
+  },
+  {
+    "word": "repast",
+    "tier": 4
+  },
+  {
+    "word": "repertory",
+    "tier": 4
+  },
+  {
+    "word": "repose",
+    "tier": 4
+  },
+  {
+    "word": "requite",
+    "tier": 4
+  },
+  {
+    "word": "resolution",
+    "tier": 3
+  },
+  {
+    "word": "respectively",
+    "tier": 4
+  },
+  {
+    "word": "retrospective",
+    "tier": 3
+  },
+  {
+    "word": "revamp",
+    "tier": 4
+  },
+  {
+    "word": "ridden",
+    "tier": 4
+  },
+  {
+    "word": "rife",
+    "tier": 3
+  },
+  {
+    "word": "rift",
+    "tier": 3
+  },
+  {
+    "word": "rococo",
+    "tier": 4
+  },
+  {
+    "word": "rue",
+    "tier": 4
+  },
+  {
+    "word": "sacrosanct",
+    "tier": 3
+  },
+  {
+    "word": "salient",
+    "tier": 2
+  },
+  {
+    "word": "sap",
+    "tier": 4
+  },
+  {
+    "word": "saturate",
+    "tier": 3
+  },
+  {
+    "word": "savant",
+    "tier": 3
+  },
+  {
+    "word": "savor",
+    "tier": 4
+  },
+  {
+    "word": "scintilla",
+    "tier": 4
+  },
+  {
+    "word": "scurvy",
+    "tier": 4
+  },
+  {
+    "word": "searchingly",
+    "tier": 4
+  },
+  {
+    "word": "secrete",
+    "tier": 4
+  },
+  {
+    "word": "secular",
+    "tier": 3
+  },
+  {
+    "word": "sedition",
+    "tier": 3
+  },
+  {
+    "word": "semantic",
+    "tier": 3
+  },
+  {
+    "word": "sentient",
+    "tier": 3
+  },
+  {
+    "word": "seraphic",
+    "tier": 4
+  },
+  {
+    "word": "shard",
+    "tier": 4
+  },
+  {
+    "word": "simultaneous",
+    "tier": 3
+  },
+  {
+    "word": "skeptic",
+    "tier": 2
+  },
+  {
+    "word": "slack",
+    "tier": 4
+  },
+  {
+    "word": "slake",
+    "tier": 4
+  },
+  {
+    "word": "slew",
+    "tier": 4
+  },
+  {
+    "word": "sobriquet",
+    "tier": 4
+  },
+  {
+    "word": "solidarity",
+    "tier": 3
+  },
+  {
+    "word": "somatic",
+    "tier": 4
+  },
+  {
+    "word": "spate",
+    "tier": 3
+  },
+  {
+    "word": "spearhead",
+    "tier": 4
+  },
+  {
+    "word": "spectrum",
+    "tier": 2
+  },
+  {
+    "word": "speculate",
+    "tier": 3
+  },
+  {
+    "word": "sportive",
+    "tier": 4
+  },
+  {
+    "word": "squalid",
+    "tier": 4
+  },
+  {
+    "word": "standing",
+    "tier": 3
+  },
+  {
+    "word": "stark",
+    "tier": 3
+  },
+  {
+    "word": "stasis",
+    "tier": 3
+  },
+  {
+    "word": "static",
+    "tier": 3
+  },
+  {
+    "word": "steep",
+    "tier": 4
+  },
+  {
+    "word": "stentorian",
+    "tier": 4
+  },
+  {
+    "word": "stigma",
+    "tier": 3
+  },
+  {
+    "word": "stingy",
+    "tier": 3
+  },
+  {
+    "word": "stint",
+    "tier": 4
+  },
+  {
+    "word": "stipulate",
+    "tier": 3
+  },
+  {
+    "word": "stratagem",
+    "tier": 3
+  },
+  {
+    "word": "stratum",
+    "tier": 4
+  },
+  {
+    "word": "strut",
+    "tier": 4
+  },
+  {
+    "word": "sublime",
+    "tier": 3
+  },
+  {
+    "word": "subpoena",
+    "tier": 4
+  },
+  {
+    "word": "succeed",
+    "tier": 4
+  },
+  {
+    "word": "sully",
+    "tier": 3
+  },
+  {
+    "word": "supposition",
+    "tier": 3
+  },
+  {
+    "word": "surmise",
+    "tier": 3
+  },
+  {
+    "word": "surrogate",
+    "tier": 3
+  },
+  {
+    "word": "symbiosis",
+    "tier": 4
+  },
+  {
+    "word": "synchronous",
+    "tier": 4
+  },
+  {
+    "word": "syntax",
+    "tier": 3
+  },
+  {
+    "word": "table",
+    "tier": 4
+  },
+  {
+    "word": "terrestrial",
+    "tier": 3
+  },
+  {
+    "word": "timely",
+    "tier": 3
+  },
+  {
+    "word": "toady",
+    "tier": 4
+  },
+  {
+    "word": "token",
+    "tier": 3
+  },
+  {
+    "word": "tome",
+    "tier": 4
+  },
+  {
+    "word": "torrid",
+    "tier": 4
+  },
+  {
+    "word": "tumultuous",
+    "tier": 3
+  },
+  {
+    "word": "unearth",
+    "tier": 3
+  },
+  {
+    "word": "unsparing",
+    "tier": 4
+  },
+  {
+    "word": "untempered",
+    "tier": 4
+  },
+  {
+    "word": "usury",
+    "tier": 4
+  },
+  {
+    "word": "vanguard",
+    "tier": 3
+  },
+  {
+    "word": "variegated",
+    "tier": 4
+  },
+  {
+    "word": "verdant",
+    "tier": 3
+  },
+  {
+    "word": "vernal",
+    "tier": 4
+  },
+  {
+    "word": "vestige",
+    "tier": 2
+  },
+  {
+    "word": "vex",
+    "tier": 3
+  },
+  {
+    "word": "via",
+    "tier": 3
+  },
+  {
+    "word": "vim",
+    "tier": 4
+  },
+  {
+    "word": "vintage",
+    "tier": 4
+  },
+  {
+    "word": "virtual",
+    "tier": 3
+  },
+  {
+    "word": "wan",
+    "tier": 4
+  },
+  {
+    "word": "warrant",
+    "tier": 2
+  },
+  {
+    "word": "welter",
+    "tier": 4
+  },
+  {
+    "word": "whereas",
+    "tier": 2
+  },
+  {
+    "word": "whet",
+    "tier": 4
+  },
+  {
+    "word": "whitewash",
+    "tier": 4
+  },
+  {
+    "word": "winnow",
+    "tier": 3
+  },
+  {
+    "word": "wizened",
+    "tier": 4
+  },
+  {
+    "word": "xenophobia",
+    "tier": 4
+  },
+  {
+    "word": "yoke",
+    "tier": 4
+  },
+  {
+    "word": "zeal",
+    "tier": 2
+  }
+]

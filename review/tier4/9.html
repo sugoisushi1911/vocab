@@ -1,0 +1,1059 @@
+import { useState, useEffect, useRef } from "react";
+
+const WORDS = [
+  {
+    word: "ANALGESIA",
+    meaning: "Inability to feel pain; numbing of pain sensation.",
+    scenes: [
+      "The soldier kept crawling through the minefield, analgesia from adrenaline masking the shrapnel lodged in his thigh.",
+      "She finished the marathon on a fractured foot — pure analgesia, pure obsession, pure catastrophic denial.",
+      "Post-surgery analgesia wore off at 3 a.m. — the scream that followed woke the entire ward instantly.",
+      "In round nine, the boxer's analgesia collapsed. Suddenly, everything that had been numb detonated at once.",
+      "Grief operates like analgesia — it numbs everything until the moment it catastrophically stops.",
+      "The surgeon's controlled analgesia let him cut without flinching; the patient floated somewhere else entirely.",
+    ],
+    example:
+      "The climber had been warned his frostbitten fingers needed immediate attention. But analgesia — the body's brutal mercy — kept the pain silent. He kept ascending. Only at base camp, when feeling returned in white-hot waves of agony, did he understand what he had destroyed.",
+    why:
+      "Pain is primal. These scenes weaponize relief itself — analgesia becomes the thing that makes catastrophe possible. The contrast of numbness collapsing into agony is viscerally sticky. The brain files it under 'danger survived without warning.'",
+    trigger: "Blood in the shoe. Still running.",
+  },
+  {
+    word: "AUGURY",
+    meaning: "An omen; a sign of what is to come.",
+    scenes: [
+      "The generals read the augury wrongly — three days later, the entire invasion collapsed in hours.",
+      "Dead birds on the runway: a dark augury no crew wanted to name aloud before takeoff.",
+      "The startup founder ignored every augury — empty offices, canceled meetings, deliberate silence.",
+      "Ancient Rome elevated augury to state science; entire legions waited while priests read the sky.",
+      "She recognized every augury that her marriage was ending — and never acted until it already had.",
+      "The auditor's quiet request for 'one more document' was an augury seasoned investors recognized immediately.",
+    ],
+    example:
+      "The market had shown every augury of collapse — inverted yield curves, executive sell-offs, muted earnings calls. Every seasoned trader saw it. Retail investors, blind to augury, kept buying. The crash came on a Tuesday. Those who'd read the signs had already moved to cash by Monday.",
+    why:
+      "Humans are pattern-seeking creatures. Augury activates our deepest anxiety: did we miss the warning? The scenes replay familiar moments of ignored signals — making the word emotionally personal, not academic.",
+    trigger: "Birds falling from clear sky.",
+  },
+  {
+    word: "BIFURCATE",
+    meaning: "To divide into two branches or paths.",
+    scenes: [
+      "At thirty, his life bifurcated violently: stay loyal to the firm, or blow the whistle.",
+      "The river bifurcated before the canyon — one channel silent, one churning with white water.",
+      "The committee bifurcated along ideological lines before a single vote had been cast.",
+      "Her ambition bifurcated at the diagnosis: fight aggressively, or accept quietly and quickly.",
+      "The crack in the dam bifurcated and raced toward the edge at terrifying, structural speed.",
+      "Epidemiologists watched the infection maps bifurcate: vaccinated cities recovered; unvaccinated ones did not.",
+    ],
+    example:
+      "The company's fate bifurcated at the board meeting. Half wanted the acquisition — fast money, safe exit. The other half wanted to build. The CEO watched the room split in real time, knowing both paths were now permanent. There was no third option. He cast the deciding ballot with a steady hand and hollow certainty.",
+    why:
+      "The fork in the road is humanity's oldest metaphor for consequence. Bifurcate makes it concrete and irreversible. The image of splitting — a river, a crack, a room — is immediately visual and spatially unforgettable.",
+    trigger: "The crack splitting the dam wall in two.",
+  },
+  {
+    word: "BILK",
+    meaning: "To cheat, defraud, or swindle someone.",
+    scenes: [
+      "The contractor bilked twelve elderly homeowners before anyone thought to compare their invoices.",
+      "He bilked the insurance company with surgical precision — fake claims, fake witnesses, fake grief.",
+      "The fund manager bilked clients for a decade while living in their dream homes.",
+      "She bilked the ticketing system using software no security team had yet imagined.",
+      "The charity bilked donors by quietly hiding 90% of every dollar in 'administrative costs.'",
+      "Ancient marketplaces were full of merchants who bilked strangers — the art is older than currency.",
+    ],
+    example:
+      "For six years, Marcus bilked the city's infrastructure budget — routing millions through shell companies, padding invoices, inventing subcontractors. He bilked with elegance: never too much at once, always plausible paperwork. The FBI agent who caught him admitted, quietly, that Marcus had left almost nothing to find. Almost.",
+    why:
+      "Betrayal of trust is viscerally enraging. Bilk captures the cold precision of fraud — not violent theft but surgical deception. The emotional heat of being cheated creates instant, sticky retention.",
+    trigger: "Contract signed. Wallet empty. Door closed.",
+  },
+  {
+    word: "BONHOMIE",
+    meaning: "Cheerful friendliness; easy, good-natured warmth.",
+    scenes: [
+      "His bonhomie disarmed the hostile negotiation room before a single agenda item was introduced.",
+      "The warden's bonhomie with new inmates was legendary — and slightly terrifying to the veterans.",
+      "She deployed bonhomie like a precision weapon: first name, eye contact, close the deal.",
+      "His bonhomie masked what the quarterly numbers confirmed: the company had six months left.",
+      "The diplomat's bonhomie survived three collapsed treaties and two attempted assassinations intact.",
+      "Beneath the effortless bonhomie, the interrogator filed away every nervous, unguarded answer.",
+    ],
+    example:
+      "Everyone assumed Chen loved people. His bonhomie was so consistent — the first name, the shoulder, the remembered birthday — that no one tracked what he extracted in return. By the time the merger closed, his bonhomie had softened every boardroom, disarmed every rival, and quietly handed him everything he wanted.",
+    why:
+      "We've all met this person. Bonhomie weaponized feels instantly recognizable. The contrast between radiated warmth and hidden calculation creates the cognitive dissonance that perfect retention requires.",
+    trigger: "The warmest handshake in the coldest room.",
+  },
+  {
+    word: "BRANDISH",
+    meaning: "To wave or display something threateningly.",
+    scenes: [
+      "The general brandished his authority over the courtroom like a blade no judge could name.",
+      "She brandished the audit report at the meeting — silence fell before she spoke a single word.",
+      "The protester brandished the minister's own signed memo, smiling with total, measured calm.",
+      "Pirates didn't need to fire the cannon if they brandished it correctly from a measured distance.",
+      "He brandished his Harvard degree at every career obstacle as though credentials were actual swords.",
+      "The lawyer brandished the suppressed email chain — the defendant's composure cracked publicly.",
+    ],
+    example:
+      "She had no intention of suing. But the attorney brandished the 47-page complaint at the CEO's assistant and requested 'a quiet meeting.' The CEO appeared in forty minutes. No lawsuit was ever filed. The threat, brandished precisely, accomplished everything the lawsuit would have — without a courtroom.",
+    why:
+      "Brandish is power made physical. It's not just threat — it's performance. The image of something dangerous being waved activates primal fear signals. The scenes span physical and psychological weapons, deepening reach.",
+    trigger: "Sword raised. Not yet swung.",
+  },
+  {
+    word: "BUFFER",
+    meaning: "Something that absorbs impact; a protective cushion.",
+    scenes: [
+      "His savings were the only buffer between a layoff and complete, irreversible financial collapse.",
+      "Diplomatic buffer states exist to absorb wars that larger powers won't fight directly.",
+      "The middle manager functioned as a human buffer — absorbing executive rage before it reached the team.",
+      "Her dark humor was the buffer that kept impossible family gatherings from becoming eruptions.",
+      "Cash buffers separate companies that survive recessions from those consumed by them.",
+      "The forest acted as a buffer — by the time the wildfire reached town, it had burned itself out.",
+    ],
+    example:
+      "He kept six months of expenses in cash. Everyone called it paranoid. When the sector imploded, he watched colleagues panic-sell retirement accounts, max credit lines, accept toxic jobs. His buffer held. He waited. He hired from the wreckage at his own terms when the dust settled. What they called paranoia, he called architecture.",
+    why:
+      "Buffer encodes both anxiety and relief. These scenes are recognizable — every person has felt exposed without one. The word activates survival instinct, which is among the strongest retention mechanisms available.",
+    trigger: "Six months in cash. The crash arrives. Still standing.",
+  },
+  {
+    word: "CLAMBER",
+    meaning: "To climb awkwardly, using hands and feet with effort.",
+    scenes: [
+      "She clambered over the security fence, scraped and breathless, three minutes before the deadline.",
+      "The toddler clambered onto the counter with terrifying determination and zero discernible strategy.",
+      "Refugees clambered into the boat at dawn, the sea indifferent to all of it.",
+      "He clambered up the corporate hierarchy for twenty years — elbows leading, not talent.",
+      "The climber clambered past the crumbling overhang, each handhold a quiet prayer.",
+      "Children clambered through the ruins after the earthquake, calling names into settling dust.",
+    ],
+    example:
+      "She had no connections, no credentials, no family money. She clambered through every door she could find: night school, side gigs, volunteer work leveraged upward rung by rung. It wasn't elegant. Her hands were always metaphorically dirty. But the day she walked into her own CEO title, she understood: clamber — not glide — was always the honest version of ambition.",
+    why:
+      "Clamber is viscerally physical. The awkward, straining energy of the word translates to emotional and social struggle effortlessly. It's the opposite of 'rise gracefully' — and that contrast locks it in memory as self-recognition.",
+    trigger: "Scraped hands. Almost there. Still going.",
+  },
+  {
+    word: "CODA",
+    meaning: "A concluding passage; a final addition that wraps things up.",
+    scenes: [
+      "The resignation letter was professionally written — the handwritten coda at the bottom was not.",
+      "Beethoven's codas never felt like endings; they felt like controlled detonations.",
+      "The trial's coda: the key witness recanted, collapsing two years of prosecution.",
+      "Her final company-wide email was gracious — the coda sent only to HR alone was devastating.",
+      "The documentary's coda was a 30-second clip that recontextualized everything before it.",
+      "What seemed like the war's coda was actually the opening of its most brutal chapter.",
+    ],
+    example:
+      "The speech had been polished, measured, politically reviewed by four advisors. Then the coda arrived — off-script, voice dropping, no teleprompter. He described what he had seen in the refugee camp. Thirty seconds. The coda eclipsed everything before it. The speech went viral for a single unrehearsed paragraph at the end.",
+    why:
+      "Codas carry disproportionate psychological weight — endings shape memory more than middles. The scenes activate the universal experience of a final word rewriting everything before it. The word becomes unforgettable as a pattern of last-moment revelation.",
+    trigger: "The speech ends. Then he says one more thing.",
+  },
+  {
+    word: "COFFER",
+    meaning: "A strongbox for valuables; a treasury's financial reserves.",
+    scenes: [
+      "The city's coffers were drained six months before anyone told the public a word.",
+      "He built elaborate security around the coffer — one key, one servant, zero witnesses.",
+      "When the estate's coffer opened at the reading, the family's shock was visible and total.",
+      "Vatican coffers have funded art, war, and silence for eight uninterrupted centuries.",
+      "The campaign's coffers held seven figures — the candidate still trailed by thirty points.",
+      "Empty coffers end empires: Rome, Spain, France — the pattern repeats with brutal regularity.",
+    ],
+    example:
+      "The foundation had raised $40 million — coffers swollen from galas, guilt, and good PR. When the auditor opened the actual books, the coffer contained $3.7 million. The rest had moved, account by account, into a chain of LLCs no board member had voted to create. The coffer was a theater set. The charity was a mechanism.",
+    why:
+      "Coffers hold concentrated power in a physical form. The image of a locked box — and what is found inside — is cinematically primal. These scenes tap into the anxiety of hidden wealth and institutional concealment.",
+    trigger: "The box opens. Everyone leans in.",
+  },
+  {
+    word: "COMPENDIUM",
+    meaning: "A concise but comprehensive collection of knowledge.",
+    scenes: [
+      "The analyst's compendium on rival firms became required reading across three continents.",
+      "She didn't write a memoir — she wrote a compendium of every failure that had shaped her.",
+      "The spy carried a compendium of cover identities, each airtight, each fully memorized.",
+      "The surgeon's compendium on rare procedural errors saved seventeen lives in its first year.",
+      "No military academy replaced the field commander's personal compendium of tactical failures.",
+      "The journalist's compendium on judicial corruption triggered a constitutional crisis overnight.",
+    ],
+    example:
+      "Before the expedition, she spent four years building her compendium: climate data, tribal histories, geological surveys, survival failures from every prior attempt. It was 800 pages. Her team mocked its weight. Sixty days into the jungle, when everything went wrong, she opened the compendium at dinner every night and found the answer. They were the first team to return.",
+    why:
+      "Compendium signals mastery compressed into portable access. The emotional power is in the image of exhaustive knowledge distilled into something you can carry. Ambition made archivable. That specificity sticks.",
+    trigger: "Every answer. One place. Still carries it.",
+  },
+  {
+    word: "CONSTRICT",
+    meaning: "To make narrow or tighten; to squeeze or compress.",
+    scenes: [
+      "Her throat constricted around the words she couldn't say before the verdict was read aloud.",
+      "The noose of sanctions constricted the regime's economy until the generals finally negotiated.",
+      "His options constricted to a single doorway: take the deal, or face trial and prison.",
+      "The python constricts with mathematical precision — enough to stop breathing, not a gram more.",
+      "Anxiety constricts the chest before the mind has identified the source of the fear.",
+      "Urban poverty constricts possibility across generations — not one catastrophe, but a thousand daily compressions.",
+    ],
+    example:
+      "The regulations constricted the pharmaceutical company's approval pipeline from twelve months to thirty-six. Investors fled. Three programs were shelved. The CEO held. Two years later, the one drug that survived — constricted, delayed, tested ruthlessly — actually worked. The others wouldn't have. The constriction had been the filter.",
+    why:
+      "Constrict is physical, claustrophobic, immediately visceral. The body understands this word before the mind processes it. Shifting between literal and metaphorical constriction deepens retention through cognitive flexibility.",
+    trigger: "The walls narrow. One door left.",
+  },
+  {
+    word: "CONTUMACIOUS",
+    meaning: "Stubbornly defiant of authority; insubordinate.",
+    scenes: [
+      "The contumacious senator refused subpoenas from three separate committees and dared them to respond.",
+      "She was labeled contumacious by every institution she ultimately proved catastrophically wrong.",
+      "The contumacious prisoner set the conditions of his own confinement — and eventually won all of them.",
+      "Every great scientist begins as a contumacious voice against an accepted, institutional consensus.",
+      "The child was labeled contumacious in four schools before one teacher recognized it as leadership.",
+      "Contumacious defendants rattle judges because defiance reveals the limits of what institutions can actually do.",
+    ],
+    example:
+      "Dr. Arnav refused to sign the suppression order. They threatened his license. He published anyway. They stripped his privileges. He testified before Congress. Contumacious to the last, he refused every settlement with conditions attached. Six years later, the policy he'd defied was overturned. The hospital issued a statement. He didn't respond.",
+    why:
+      "Contumacious activates both admiration and anxiety simultaneously. The emotional charge of righteous defiance meeting institutional retaliation makes this word deeply personal — and personal words are unforgettable words.",
+    trigger: "The letter arrives. He doesn't open it.",
+  },
+  {
+    word: "CONVOKE",
+    meaning: "To call together officially; to summon an assembly.",
+    scenes: [
+      "The general convoked his commanders at midnight — no one in that room slept again that week.",
+      "Parliament was convoked for the first time in eleven years — something fundamental had finally broken.",
+      "She convoked the emergency board meeting via encrypted message, no reason given, mandatory attendance.",
+      "The pope convoked the council at dawn; by noon, three cardinals had lost their positions completely.",
+      "The tribal council was convoked by fire signal — runners were already moving across the valley.",
+      "He convoked the press conference at 6 a.m., knowing the controlled chaos would dominate the news.",
+    ],
+    example:
+      "She convoked all senior leadership for 7 a.m. Monday with one message: 'We have a problem. Mandatory.' Forty executives entered expecting a crisis. They found a whiteboard with two questions: What are we for? Who are we failing? She had convoked them not for panic — but for a reckoning. The meeting lasted nine hours.",
+    why:
+      "Convoke carries the electric charge of formal emergency. These scenes activate primal group-alert responses — something large enough to summon everyone, no explanation given. That urgency embeds the word in emotional memory.",
+    trigger: "The summons. No explanation. Everyone comes.",
+  },
+  {
+    word: "COSSET",
+    meaning: "To pamper; to treat with excessive or indulgent care.",
+    scenes: [
+      "The heiress was cosseted so completely she couldn't navigate a grocery store at twenty-five.",
+      "Military training exists to systematically de-cosset recruits who've never been denied a single thing.",
+      "He cosseted his star employee so aggressively she became useless outside his specific protection.",
+      "The cosseted heir signed documents he hadn't read, in offices he'd never once visited.",
+      "She cosseted her grief — refusing every distraction — until the grief became her entire personality.",
+      "The studio cosseted its lead actor through three abusive productions before the reckoning came publicly.",
+    ],
+    example:
+      "His parents had cosseted him through every failure — hired lawyers, paid damages, made calls. At thirty-four, he was brilliant, charming, and utterly unprepared for the disaster money couldn't cushion. When the fraud charges came, there was no one left to call. The years of being cosseted had insulated him from every skill he now desperately needed.",
+    why:
+      "Cosseting is seductive and secretly devastating. These scenes activate the anxiety that too much comfort creates fragility. The tension between apparent privilege and hidden destruction makes this word psychologically resonant and personally uncomfortable.",
+    trigger: "Every fall caught. Until the one that wasn't.",
+  },
+  {
+    word: "COTERIE",
+    meaning: "A small, exclusive group sharing common interests or pursuits.",
+    scenes: [
+      "His inner coterie knew the real numbers — everyone outside it received an entirely different story.",
+      "The literary coterie controlled which voices were published and which disappeared quietly into obscurity.",
+      "Her coterie of advisors functioned less as a team than as a mutual protection society.",
+      "The coterie around the dictator had lasted thirty years — and dissolved entirely in thirty-six hours.",
+      "Silicon Valley's funding coterie decides what becomes real technology and what stays a founder's pitch.",
+      "The artist's coterie celebrated his failures as loudly as his successes — the truest loyalty imaginable.",
+    ],
+    example:
+      "The policy wasn't written in committee. It was written over dinner by a coterie of seven — two economists, a former defense secretary, a tech executive, a philosopher, and two people whose titles didn't capture their actual power. Their consensus became the policy. Their silence made the coterie permanent. No photograph of all seven together exists.",
+    why:
+      "Coteries are the hidden architecture of institutional power. These scenes reveal how small groups shape enormous outcomes — a psychologically charged recognition. The exclusivity and concealment create immediate fascination.",
+    trigger: "Seven people. Never photographed together.",
+  },
+  {
+    word: "DECLAIM",
+    meaning: "To speak dramatically in a loud, rhetorical manner.",
+    scenes: [
+      "He declaimed the manifesto in the rain outside Parliament — twelve cameras, zero legislative votes.",
+      "She didn't argue in the boardroom — she declaimed, and the room reorganized itself around her.",
+      "The revolutionary declaimed from the prison wall the morning before his scheduled execution.",
+      "Lawyers who declaim instead of argue lose cases but earn historical footnotes and lasting infamy.",
+      "He declaimed his resignation to an empty room — rehearsing for the press who would follow.",
+      "Shakespeare's actors didn't speak — they declaimed, filling entire theaters with no amplification.",
+    ],
+    example:
+      "The activist had been ignored for eight years — petitions, letters, quiet testimony before indifferent committees. Then she declaimed. Standing in the square without permission, amplified by nothing but anger and training, she declaimed for forty minutes. The video reached twenty million people by morning. What eight years of correct procedure failed to accomplish, forty minutes of declaiming did.",
+    why:
+      "Declaiming is performance meeting desperation. These scenes activate something primal about public voice — its power, its theater, its risk. The word becomes inseparable from the image of a single voice refusing institutional silence.",
+    trigger: "No microphone. Still the whole square hears.",
+  },
+  {
+    word: "DECLIVITY",
+    meaning: "A downward slope; a descending incline.",
+    scenes: [
+      "The army retreated down the declivity in chaos — no formation holds on that gradient.",
+      "Property values followed the town's physical declivity: lower street, lower price, without exception.",
+      "The skier misread the declivity at the ridge's edge and was airborne before registering the drop.",
+      "Moral declivities feel gradual — the slide is invisible until the bottom suddenly appears.",
+      "The recession began as a declivity so gentle that most economists kept calling it 'turbulence.'",
+      "At the declivity's end, the river flattened and the forest opened — beauty born from long descent.",
+    ],
+    example:
+      "The fund's performance followed a declivity so gradual that quarterly reports masked it entirely. Down 2%. Then 3%. Then 4.5%. Each number in isolation was manageable. But the declivity, charted across eighteen months, was a cliff in slow motion. Investors who saw the slope sold in October. The rest held until March, when 'manageable descent' became catastrophic loss.",
+    why:
+      "Declivity captures the psychology of gradual ruin. The image of a slope — gentle at first, catastrophic in accumulation — maps onto every human experience of ignoring warning signs. The word becomes a metaphor for slow disaster recognized too late.",
+    trigger: "Still standing. But the ground is moving down.",
+  },
+  {
+    word: "DIAPHANOUS",
+    meaning: "So thin as to be translucent; light and delicate.",
+    scenes: [
+      "Her diaphanous veil hid nothing — grief was fully visible through every single thread.",
+      "The fog was diaphanous at dawn — solid enough to feel, thin enough to see through.",
+      "The diaphanous curtain moved in a way that made the entire room feel like a held breath.",
+      "His alibi was diaphanous under questioning: technically present, structurally invisible, easily collapsed.",
+      "The old silk district made fabric so diaphanous it was sold by weight measured in whispers.",
+      "The diaphanous boundary between ambition and obsession collapsed sometime in the third year, quietly.",
+    ],
+    example:
+      "The gown was diaphanous — impossibly light, each layer barely present, dissolving under gallery light while somehow still holding shape. She wore it to the trial. The choice was deliberate: diaphanous presence, maximum impact. The jury watched her enter and understood — before a single attorney spoke — that this was someone who had learned to make invisibility magnetic.",
+    why:
+      "Diaphanous is sensory and rare. These scenes encode it through opposing tensions: thin yet visible, delicate yet structural, barely there yet impossible to ignore. That physical contradiction creates multiple memory paths to the same word.",
+    trigger: "Present but barely. Still impossible to ignore.",
+  },
+  {
+    word: "DICTUM",
+    meaning: "An authoritative formal statement; a ruling or principle.",
+    scenes: [
+      "The court's dictum settled forty years of legal confusion in exactly two precise sentences.",
+      "His dictum about never emailing anything sensitive saved him when the subpoenas arrived.",
+      "The general's dictum: never hold ground you cannot resupply. History kept proving him correct.",
+      "She built her career on one early dictum: be the first to know, the last to speak.",
+      "The studio's internal dictum was simple and brutal: every film opens at $40M or it dies.",
+      "Ancient legal dictums outlasted the civilizations that produced them by several centuries without flinching.",
+    ],
+    example:
+      "The fund's founding dictum was three words: protect the principal. Not maximize returns. Not beat the index. Protect the principal. When markets imploded, every manager who had violated that dictum watched clients vanish. The founder did not. His dictum — mocked for years as timid — had been architecture. Architecture holds.",
+    why:
+      "Dictums distill wisdom to maximum compression. These scenes show dictums as survival tools — creating intellectual excitement about concentrated intelligence. The word becomes synonymous with elite strategic clarity.",
+    trigger: "Three words. Still running the decision years later.",
+  },
+  {
+    word: "DILATE",
+    meaning: "To enlarge, expand; or to speak at excessive length on a topic.",
+    scenes: [
+      "His pupils dilated in the dark briefing room — fear dressed precisely as focus.",
+      "She dilated on the subject for forty minutes until the committee quietly stopped taking notes.",
+      "The wound dilated under infection, expanding faster than the surgeon's ability to fully address it.",
+      "In crisis, effective leaders dilate their awareness — nothing collapsing into dangerous tunnel vision.",
+      "The professor dilated on every tangent until the original thesis became archaeologically buried beneath it.",
+      "Her confidence dilated the room — she arrived small; somehow the space became entirely hers.",
+    ],
+    example:
+      "The cardiologist dilated the blocked artery in fourteen minutes. Afterward, she told students: 'The artery dilated. Everything beyond it recovered.' She paused. 'That's always the lesson. Sometimes the only surgery is opening what fear has closed. The system wants to function. Let it dilate.'",
+    why:
+      "Dilate carries physical vividness — expanding pupils, arteries, wounds — and metaphorical richness simultaneously. The dual meaning, physical and rhetorical, creates two distinct memory paths converging on the same word.",
+    trigger: "Eyes widen. The room opens. Cannot unsee it.",
+  },
+  {
+    word: "DIN",
+    meaning: "A loud, prolonged, overwhelming noise.",
+    scenes: [
+      "The factory's din was so complete that workers communicated entirely through practiced gesture.",
+      "She made the most important decision of her career at peak din in a room where she couldn't hear herself.",
+      "The din of online accusations overwhelmed every attempt at coherent, measured rebuttal.",
+      "Traders operated with total precision inside a din that would paralyze any civilian instantly.",
+      "The refugee camp's din never stopped — concentrated need is always extremely loud.",
+      "The city's political din was so relentless that actual governing happened in total, deliberate silence.",
+    ],
+    example:
+      "The startup's open floor plan generated a din that founders called 'creative energy.' Data told a different story. The three engineers producing 80% of the company's output worked between 11 p.m. and 4 a.m., when the din stopped. The company redesigned the office eventually. The din had never been culture — it had been camouflage for the absence of focus.",
+    why:
+      "Din is immediately sensory — the brain hears it while reading the word. The scenes show din as both environment and metaphor, creating physical-emotional crossover. Sensory words have the deepest retention curves.",
+    trigger: "Everyone talking. Nothing heard.",
+  },
+  {
+    word: "DISTAFF",
+    meaning: "Relating to the female side or line; women's domain (historical).",
+    scenes: [
+      "The distaff line of that dynasty held power for a century — acknowledged nowhere in official records.",
+      "Her skills were called 'distaff concerns' until the company nearly collapsed without them.",
+      "The distaff side managed the estate; the male side managed the reputation of managing it.",
+      "Medieval distaff labor built economies that no chronicler troubled themselves to acknowledge or record.",
+      "She reclaimed the word 'distaff' as an act of historical excavation, not apology.",
+      "The family's distaff wisdom passed orally for generations — never written down, never once lost.",
+    ],
+    example:
+      "Historians had studied the king for decades. No one had examined the distaff structure actually keeping the kingdom functional: the queen's administrative network, the noblewomen's economic alliances, the distaff channels moving information faster than any court messenger. When a researcher finally mapped the distaff side, she found a parallel government — more effective, completely absent from official record.",
+    why:
+      "Distaff reveals the hidden architecture of historical erasure. The emotional charge of concealed competence — made invisible by category — makes this word immediately politically and personally resonant.",
+    trigger: "The invisible hand. The uncredited architecture.",
+  },
+  {
+    word: "DITHER",
+    meaning: "To be unable to decide; to act nervously or indecisively.",
+    scenes: [
+      "He dithered at the acquisition threshold — six months later, a competitor closed it instead.",
+      "She watched her father dither over the menu while the waiter's patience visibly calcified.",
+      "The general dithered at the river crossing; by dawn, the strategic moment had permanently closed.",
+      "Markets punish those who dither at pivot points with a mercilessness that is almost clarifying.",
+      "He dithered over the resignation letter so long that the decision effectively made itself.",
+      "She stopped dithering the moment she understood: indecision is a choice — always in someone else's favor.",
+    ],
+    example:
+      "The board dithered for eight months over succession. Too many candidates. Too many protected relationships. While they dithered, three senior executives left for competitors, two clients opened conversations with rivals, and the market's assessment of the company dropped 18%. What the board called 'careful consideration' was dithering. The cost of not choosing was paid by everyone except the people who refused to choose.",
+    why:
+      "Dithering is a universal human failure. These scenes activate retrospective anxiety — recognizing our own indecision in others. The word becomes a private mirror, and private mirrors are among the most unforgettable things language can create.",
+    trigger: "Still deciding. The moment already closed.",
+  },
+  {
+    word: "DIURNAL",
+    meaning: "Occurring during the day; of or relating to a daily cycle.",
+    scenes: [
+      "The trader's diurnal rhythm was built entirely around market hours — everything else arranged around them.",
+      "Diurnal temperature swings in the Sahara could kill by afternoon what had survived by morning.",
+      "Her anxiety was strictly diurnal — panic at dawn, calm by midnight, panic again at 6 a.m.",
+      "The diplomat's diurnal schedule was a masterpiece of controlled access and managed institutional visibility.",
+      "Migratory birds follow diurnal cues with navigational precision that satellites haven't yet replicated.",
+      "The ICU nurse's diurnal patterns created a biological clock that never fully reset on days off.",
+    ],
+    example:
+      "He had studied the criminal's diurnal pattern for sixteen days before moving. Coffee at 7:12. Gym at 8:00. Office at 10:00. Lunch alone at the same restaurant at 12:55. Back by 1:30. Out by 6. The diurnal pattern was the vulnerability. On day seventeen, the investigator was at the restaurant at 12:55. The coffee was already on the table. The arrest was the calmest moment of either man's week.",
+    why:
+      "Diurnal makes the ordinary feel strategic. These scenes reveal that daily time patterns are behavioral data — and that observing them is intelligence. The word becomes a lens for seeing routine as surveillance.",
+    trigger: "Same hour, every day. Someone is watching.",
+  },
+  {
+    word: "DOFF",
+    meaning: "To remove or take off clothing, especially a hat.",
+    scenes: [
+      "He doffed his hat to her before the duel — the last courtesy before genuine, intended violence.",
+      "She doffed the corporate identity the moment the elevator closed — a different person, a different walk.",
+      "Miners doff full safety gear through ritual sequences; one wrong step and the protocol fails catastrophically.",
+      "The king doffed his crown in the painting — the only image of him looking completely human.",
+      "He doffed every professional armor on his last day: arrived in jeans, left with nothing formal to prove.",
+      "The surgeon doffs gloves with a practiced snap — the case is closed, the next life begins.",
+    ],
+    example:
+      "The spy had worn the cover identity for three years — the accent, the name, the history, the habits. On extraction day, sitting alone in the safe house, she doffed all of it for the first time in thirty-seven months. Accent released. Name set down. Posture changed. Three years of constructed identity, doffed in forty minutes of silence. She sat with what remained and tried to remember what it felt like to simply be herself.",
+    why:
+      "Doff is an act of identity release. These scenes use it physically, ceremonially, and existentially — hat, armor, persona. The emotional range from polite courtesy to deep psychological shedding makes this word unexpectedly rich and permanently memorable.",
+    trigger: "The uniform drops. What's underneath?",
+  },
+];
+
+const ACCENT = "#c8963e";
+const ACCENT_DIM = "#8a6428";
+const DANGER = "#c0392b";
+const BG = "#0d0d0d";
+const SURFACE = "#141414";
+const SURFACE2 = "#1a1a1a";
+const BORDER = "#262626";
+const TEXT = "#e8e4de";
+const TEXT_DIM = "#8a8680";
+const TEXT_MUTED = "#5a5652";
+
+export default function GREVocabEngine() {
+  const [idx, setIdx] = useState(0);
+  const [view, setView] = useState("scenes");
+  const [search, setSearch] = useState("");
+  const [navOpen, setNavOpen] = useState(false);
+  const [flash, setFlash] = useState(false);
+  const mainRef = useRef(null);
+
+  useEffect(() => {
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href =
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Barlow+Condensed:wght@400;600;700&display=swap";
+    document.head.appendChild(link);
+    return () => document.head.removeChild(link);
+  }, []);
+
+  const word = WORDS[idx];
+
+  const navigate = (dir) => {
+    setFlash(true);
+    setTimeout(() => {
+      setIdx((i) => (i + dir + WORDS.length) % WORDS.length);
+      setView("scenes");
+      setFlash(false);
+      if (mainRef.current) mainRef.current.scrollTop = 0;
+    }, 120);
+  };
+
+  const goTo = (i) => {
+    setFlash(true);
+    setTimeout(() => {
+      setIdx(i);
+      setView("scenes");
+      setNavOpen(false);
+      setFlash(false);
+      if (mainRef.current) mainRef.current.scrollTop = 0;
+    }, 100);
+  };
+
+  useEffect(() => {
+    const handler = (e) => {
+      if (e.key === "ArrowRight") navigate(1);
+      if (e.key === "ArrowLeft") navigate(-1);
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, []);
+
+  const filtered = WORDS.filter((w) =>
+    w.word.toLowerCase().includes(search.toLowerCase())
+  );
+
+  const tabs = [
+    { id: "scenes", label: "SCENES" },
+    { id: "example", label: "EXAMPLE" },
+    { id: "why", label: "RETENTION" },
+  ];
+
+  return (
+    <div
+      style={{
+        fontFamily: "'Barlow Condensed', sans-serif",
+        background: BG,
+        minHeight: "100vh",
+        color: TEXT,
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      <style>{`
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 2px; }
+        ::selection { background: ${ACCENT}44; color: ${TEXT}; }
+      `}</style>
+
+      {/* TOP BAR */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          padding: "12px 20px",
+          borderBottom: `1px solid ${BORDER}`,
+          background: SURFACE,
+          position: "sticky",
+          top: 0,
+          zIndex: 50,
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+          <div
+            style={{
+              width: 8,
+              height: 8,
+              borderRadius: "50%",
+              background: ACCENT,
+              boxShadow: `0 0 6px ${ACCENT}88`,
+            }}
+          />
+          <span
+            style={{
+              fontSize: 11,
+              letterSpacing: "0.18em",
+              color: TEXT_MUTED,
+              fontWeight: 600,
+            }}
+          >
+            GRE NEURAL ENGINE
+          </span>
+        </div>
+
+        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+          <span style={{ fontSize: 12, color: TEXT_MUTED, letterSpacing: "0.1em" }}>
+            {String(idx + 1).padStart(2, "0")}{" "}
+            <span style={{ color: BORDER }}>—</span>{" "}
+            {String(WORDS.length).padStart(2, "0")}
+          </span>
+
+          {/* Progress bar */}
+          <div
+            style={{
+              width: 80,
+              height: 2,
+              background: BORDER,
+              borderRadius: 1,
+              overflow: "hidden",
+            }}
+          >
+            <div
+              style={{
+                height: "100%",
+                width: `${((idx + 1) / WORDS.length) * 100}%`,
+                background: ACCENT,
+                transition: "width 0.3s ease",
+              }}
+            />
+          </div>
+
+          <button
+            onClick={() => setNavOpen(!navOpen)}
+            style={{
+              background: navOpen ? ACCENT + "22" : "transparent",
+              border: `1px solid ${navOpen ? ACCENT + "44" : BORDER}`,
+              color: navOpen ? ACCENT : TEXT_DIM,
+              padding: "4px 10px",
+              borderRadius: 3,
+              fontSize: 11,
+              letterSpacing: "0.12em",
+              cursor: "pointer",
+              fontFamily: "inherit",
+              fontWeight: 600,
+            }}
+          >
+            ALL WORDS
+          </button>
+        </div>
+      </div>
+
+      {/* NAV PANEL */}
+      {navOpen && (
+        <div
+          style={{
+            position: "absolute",
+            top: 49,
+            right: 0,
+            width: 280,
+            background: SURFACE,
+            border: `1px solid ${BORDER}`,
+            borderTop: "none",
+            zIndex: 100,
+            maxHeight: 420,
+            overflow: "hidden",
+            display: "flex",
+            flexDirection: "column",
+          }}
+        >
+          <div style={{ padding: "10px 12px", borderBottom: `1px solid ${BORDER}` }}>
+            <input
+              placeholder="SEARCH..."
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              style={{
+                width: "100%",
+                background: BG,
+                border: `1px solid ${BORDER}`,
+                color: TEXT,
+                padding: "6px 10px",
+                fontSize: 12,
+                letterSpacing: "0.1em",
+                fontFamily: "'Barlow Condensed', sans-serif",
+                outline: "none",
+                borderRadius: 2,
+              }}
+            />
+          </div>
+          <div style={{ overflowY: "auto", flex: 1 }}>
+            {filtered.map((w, i) => {
+              const realIdx = WORDS.indexOf(w);
+              return (
+                <button
+                  key={w.word}
+                  onClick={() => goTo(realIdx)}
+                  style={{
+                    display: "block",
+                    width: "100%",
+                    textAlign: "left",
+                    background: realIdx === idx ? ACCENT + "18" : "transparent",
+                    border: "none",
+                    borderBottom: `1px solid ${BORDER}`,
+                    borderLeft: realIdx === idx ? `2px solid ${ACCENT}` : "2px solid transparent",
+                    color: realIdx === idx ? ACCENT : TEXT_DIM,
+                    padding: "9px 14px",
+                    fontSize: 13,
+                    letterSpacing: "0.12em",
+                    cursor: "pointer",
+                    fontFamily: "'Barlow Condensed', sans-serif",
+                    fontWeight: realIdx === idx ? 600 : 400,
+                    transition: "all 0.1s",
+                  }}
+                >
+                  <span style={{ color: TEXT_MUTED, fontSize: 10, marginRight: 8 }}>
+                    {String(realIdx + 1).padStart(2, "0")}
+                  </span>
+                  {w.word}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* MAIN */}
+      <div
+        ref={mainRef}
+        style={{
+          maxWidth: 680,
+          margin: "0 auto",
+          padding: "32px 20px 48px",
+          opacity: flash ? 0 : 1,
+          transition: "opacity 0.12s ease",
+        }}
+      >
+        {/* WORD HEADER */}
+        <div style={{ marginBottom: 28 }}>
+          <div
+            style={{
+              fontFamily: "'Barlow Condensed', sans-serif",
+              fontSize: 10,
+              letterSpacing: "0.22em",
+              color: ACCENT,
+              fontWeight: 600,
+              marginBottom: 10,
+            }}
+          >
+            CLASSIFIED — WORD {String(idx + 1).padStart(2, "0")} OF {WORDS.length}
+          </div>
+
+          <h1
+            style={{
+              fontFamily: "'Cormorant Garamond', serif",
+              fontSize: "clamp(52px, 10vw, 88px)",
+              fontWeight: 600,
+              letterSpacing: "0.02em",
+              lineHeight: 0.9,
+              color: TEXT,
+              marginBottom: 16,
+            }}
+          >
+            {word.word}
+          </h1>
+
+          <div
+            style={{
+              display: "flex",
+              alignItems: "flex-start",
+              gap: 10,
+              paddingTop: 14,
+              borderTop: `1px solid ${BORDER}`,
+            }}
+          >
+            <span
+              style={{
+                fontSize: 9,
+                letterSpacing: "0.18em",
+                color: DANGER,
+                fontWeight: 700,
+                paddingTop: 2,
+                flexShrink: 0,
+              }}
+            >
+              MEANING
+            </span>
+            <p
+              style={{
+                fontFamily: "'Cormorant Garamond', serif",
+                fontSize: 20,
+                color: TEXT_DIM,
+                fontStyle: "italic",
+                lineHeight: 1.3,
+              }}
+            >
+              {word.meaning}
+            </p>
+          </div>
+        </div>
+
+        {/* TABS */}
+        <div
+          style={{
+            display: "flex",
+            gap: 0,
+            borderBottom: `1px solid ${BORDER}`,
+            marginBottom: 28,
+          }}
+        >
+          {tabs.map((t) => (
+            <button
+              key={t.id}
+              onClick={() => setView(t.id)}
+              style={{
+                background: "transparent",
+                border: "none",
+                borderBottom: view === t.id ? `2px solid ${ACCENT}` : "2px solid transparent",
+                color: view === t.id ? ACCENT : TEXT_MUTED,
+                padding: "8px 18px 9px",
+                fontSize: 11,
+                letterSpacing: "0.18em",
+                cursor: "pointer",
+                fontFamily: "'Barlow Condensed', sans-serif",
+                fontWeight: 600,
+                transition: "all 0.15s",
+                marginBottom: -1,
+              }}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        {/* CONTENT */}
+        {view === "scenes" && (
+          <div>
+            <div style={{ marginBottom: 8 }}>
+              <span
+                style={{
+                  fontSize: 9,
+                  letterSpacing: "0.2em",
+                  color: TEXT_MUTED,
+                  fontWeight: 600,
+                }}
+              >
+                MULTI-LAYER REALITY SCENES
+              </span>
+            </div>
+            {word.scenes.map((scene, i) => (
+              <div
+                key={i}
+                style={{
+                  display: "flex",
+                  gap: 16,
+                  padding: "16px 0",
+                  borderBottom: `1px solid ${BORDER}`,
+                  alignItems: "flex-start",
+                }}
+              >
+                <div
+                  style={{
+                    fontFamily: "'JetBrains Mono', monospace",
+                    fontSize: 10,
+                    color: ACCENT_DIM,
+                    paddingTop: 3,
+                    flexShrink: 0,
+                    fontWeight: 500,
+                  }}
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </div>
+                <p
+                  style={{
+                    fontFamily: "'Cormorant Garamond', serif",
+                    fontSize: 19,
+                    lineHeight: 1.55,
+                    color: TEXT,
+                    fontStyle: "italic",
+                  }}
+                >
+                  {scene}
+                </p>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {view === "example" && (
+          <div>
+            <div style={{ marginBottom: 16 }}>
+              <span
+                style={{
+                  fontSize: 9,
+                  letterSpacing: "0.2em",
+                  color: TEXT_MUTED,
+                  fontWeight: 600,
+                }}
+              >
+                REALITY-LEVEL EXAMPLE
+              </span>
+            </div>
+            <div
+              style={{
+                borderLeft: `3px solid ${ACCENT}`,
+                paddingLeft: 20,
+                paddingTop: 4,
+                paddingBottom: 4,
+              }}
+            >
+              <p
+                style={{
+                  fontFamily: "'Cormorant Garamond', serif",
+                  fontSize: 21,
+                  lineHeight: 1.7,
+                  color: TEXT,
+                  fontStyle: "italic",
+                }}
+              >
+                {word.example}
+              </p>
+            </div>
+          </div>
+        )}
+
+        {view === "why" && (
+          <div>
+            <div style={{ marginBottom: 20 }}>
+              <span
+                style={{
+                  fontSize: 9,
+                  letterSpacing: "0.2em",
+                  color: TEXT_MUTED,
+                  fontWeight: 600,
+                }}
+              >
+                WHY THIS BECOMES UNFORGETTABLE
+              </span>
+            </div>
+            <p
+              style={{
+                fontFamily: "'Cormorant Garamond', serif",
+                fontSize: 20,
+                lineHeight: 1.7,
+                color: TEXT_DIM,
+                marginBottom: 40,
+              }}
+            >
+              {word.why}
+            </p>
+          </div>
+        )}
+
+        {/* MENTAL TRIGGER — always visible */}
+        <div
+          style={{
+            marginTop: 40,
+            padding: "16px 20px",
+            background: SURFACE2,
+            border: `1px solid ${ACCENT}33`,
+            borderLeft: `3px solid ${ACCENT}`,
+            display: "flex",
+            alignItems: "center",
+            gap: 16,
+          }}
+        >
+          <div>
+            <div
+              style={{
+                fontSize: 9,
+                letterSpacing: "0.2em",
+                color: ACCENT_DIM,
+                fontWeight: 600,
+                marginBottom: 6,
+              }}
+            >
+              MENTAL TRIGGER
+            </div>
+            <p
+              style={{
+                fontFamily: "'JetBrains Mono', monospace",
+                fontSize: 14,
+                color: ACCENT,
+                letterSpacing: "0.04em",
+                lineHeight: 1.4,
+              }}
+            >
+              {word.trigger}
+            </p>
+          </div>
+        </div>
+
+        {/* NAV BUTTONS */}
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            marginTop: 40,
+            gap: 12,
+          }}
+        >
+          <button
+            onClick={() => navigate(-1)}
+            style={{
+              flex: 1,
+              padding: "13px 0",
+              background: "transparent",
+              border: `1px solid ${BORDER}`,
+              color: TEXT_DIM,
+              fontSize: 12,
+              letterSpacing: "0.18em",
+              cursor: "pointer",
+              fontFamily: "'Barlow Condensed', sans-serif",
+              fontWeight: 600,
+              transition: "all 0.15s",
+            }}
+            onMouseEnter={(e) => {
+              e.target.style.borderColor = ACCENT + "66";
+              e.target.style.color = ACCENT;
+            }}
+            onMouseLeave={(e) => {
+              e.target.style.borderColor = BORDER;
+              e.target.style.color = TEXT_DIM;
+            }}
+          >
+            ← PREV
+          </button>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 6,
+              flexShrink: 0,
+            }}
+          >
+            {WORDS.map((_, i) => (
+              <div
+                key={i}
+                onClick={() => goTo(i)}
+                style={{
+                  width: i === idx ? 16 : 4,
+                  height: 4,
+                  borderRadius: 2,
+                  background: i === idx ? ACCENT : BORDER,
+                  cursor: "pointer",
+                  transition: "all 0.2s",
+                }}
+              />
+            ))}
+          </div>
+          <button
+            onClick={() => navigate(1)}
+            style={{
+              flex: 1,
+              padding: "13px 0",
+              background: "transparent",
+              border: `1px solid ${BORDER}`,
+              color: TEXT_DIM,
+              fontSize: 12,
+              letterSpacing: "0.18em",
+              cursor: "pointer",
+              fontFamily: "'Barlow Condensed', sans-serif",
+              fontWeight: 600,
+              transition: "all 0.15s",
+            }}
+            onMouseEnter={(e) => {
+              e.target.style.borderColor = ACCENT + "66";
+              e.target.style.color = ACCENT;
+            }}
+            onMouseLeave={(e) => {
+              e.target.style.borderColor = BORDER;
+              e.target.style.color = TEXT_DIM;
+            }}
+          >
+            NEXT →
+          </button>
+        </div>
+
+        <div
+          style={{
+            marginTop: 24,
+            textAlign: "center",
+            fontSize: 10,
+            color: TEXT_MUTED,
+            letterSpacing: "0.14em",
+          }}
+        >
+          USE ← → ARROW KEYS TO NAVIGATE
+        </div>
+      </div>
+    </div>
+  );
+}
